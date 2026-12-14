@@ -1,0 +1,7685 @@
+[
+  {
+    "title": "Hallo & willkommen",
+    "source": "Jaquelin",
+    "cards": [
+      {
+        "hy": "Բարև",
+        "lat": "Barev",
+        "de": "Hallo"
+      },
+      {
+        "hy": "Բարև ձեզ",
+        "lat": "Barev dzez",
+        "de": "Guten Tag (höflich)",
+        "aliases": [
+          "Barev dzez"
+        ]
+      },
+      {
+        "hy": "Բարի լույս",
+        "lat": "Bari luys",
+        "de": "Guten Morgen"
+      },
+      {
+        "hy": "Բարի օր",
+        "lat": "Bari or",
+        "de": "Einen guten Tag"
+      },
+      {
+        "hy": "Բարի երեկո",
+        "lat": "Bari yereko",
+        "de": "Guten Abend"
+      },
+      {
+        "hy": "Ողջույն",
+        "lat": "Voghjuyn",
+        "de": "Sei gegrüßt"
+      },
+      {
+        "hy": "Հաջողություն",
+        "lat": "Hajoghootyoon",
+        "de": "Viel Glück"
+      },
+      {
+        "hy": "Հաջող",
+        "lat": "Hajogh",
+        "de": "Tschüss"
+      },
+      {
+        "hy": "Ցտեսություն",
+        "lat": "Tsetesootyoon",
+        "de": "Auf Wiedersehen"
+      },
+      {
+        "hy": "Բարի գիշեր",
+        "lat": "Bari gisher",
+        "de": "Gute Nacht"
+      }
+    ]
+  },
+  {
+    "title": "Wie geht’s?",
+    "source": "Jaquelin",
+    "cards": [
+      {
+        "hy": "Ինչպե՞ս ես",
+        "lat": "Inchpes es?",
+        "de": "Wie geht es dir?"
+      },
+      {
+        "hy": "Ինչպե՞ս եք",
+        "lat": "Inchpes eq?",
+        "de": "Wie geht es Ihnen?"
+      },
+      {
+        "hy": "Ո՞նց ես",
+        "lat": "Vontses?",
+        "de": "Wie geht’s dir? (locker)",
+        "aliases": [
+          "Vonts es"
+        ]
+      },
+      {
+        "hy": "Լավ եմ",
+        "lat": "Lav em",
+        "de": "Mir geht es gut"
+      },
+      {
+        "hy": "Լավ եմ, իսկ դո՞ւ",
+        "lat": "Lav em, isk doo?",
+        "de": "Mir geht es gut, und dir?"
+      },
+      {
+        "hy": "Շնորհակալություն",
+        "lat": "Shnorhakalootyoon",
+        "de": "Danke",
+        "aliases": [
+          "Shnorhakalutyun"
+        ]
+      },
+      {
+        "hy": "Շատ լավ",
+        "lat": "Shat lav",
+        "de": "Sehr gut"
+      },
+      {
+        "hy": "Հրաշալի",
+        "lat": "Hrashali",
+        "de": "Wunderbar"
+      },
+      {
+        "hy": "Վատ չեմ",
+        "lat": "Vat chem",
+        "de": "Mir geht es nicht schlecht"
+      },
+      {
+        "hy": "Ոչինչ",
+        "lat": "Vochinch",
+        "de": "Es geht"
+      },
+      {
+        "hy": "Պատրա՞ստ ես",
+        "lat": "Patrast es?",
+        "de": "Bist du bereit?"
+      }
+    ]
+  },
+  {
+    "title": "Du und ich",
+    "source": "Jaquelin",
+    "cards": [
+      {
+        "hy": "ես",
+        "lat": "Yes",
+        "de": "ich"
+      },
+      {
+        "hy": "դու",
+        "lat": "Doo",
+        "de": "du"
+      },
+      {
+        "hy": "նա",
+        "lat": "Naa",
+        "de": "er / sie"
+      },
+      {
+        "hy": "մենք",
+        "lat": "Menq",
+        "de": "wir"
+      },
+      {
+        "hy": "դուք",
+        "lat": "Dooq",
+        "de": "ihr / Sie"
+      },
+      {
+        "hy": "նրանք",
+        "lat": "Nraanq",
+        "de": "sie (Plural)"
+      },
+      {
+        "hy": "իմ",
+        "lat": "im",
+        "de": "mein"
+      },
+      {
+        "hy": "քո",
+        "lat": "qo",
+        "de": "dein"
+      },
+      {
+        "hy": "ընկեր",
+        "lat": "enker",
+        "de": "Freund"
+      },
+      {
+        "hy": "ընկերուհի",
+        "lat": "enkeroohee",
+        "de": "Freundin"
+      },
+      {
+        "hy": "ուսուցիչ",
+        "lat": "oosootsich",
+        "de": "Lehrer"
+      }
+    ]
+  },
+  {
+    "title": "Sein & Verneinung",
+    "source": "Jaquelin",
+    "cards": [
+      {
+        "hy": "Ես եմ",
+        "lat": "Yes em",
+        "de": "ich bin"
+      },
+      {
+        "hy": "Դու ես",
+        "lat": "Doo es",
+        "de": "du bist"
+      },
+      {
+        "hy": "Նա է",
+        "lat": "Naa e",
+        "de": "er ist / sie ist"
+      },
+      {
+        "hy": "Մենք ենք",
+        "lat": "Menq enq",
+        "de": "wir sind"
+      },
+      {
+        "hy": "Դուք եք",
+        "lat": "Dooq eq",
+        "de": "ihr seid / Sie sind"
+      },
+      {
+        "hy": "Նրանք են",
+        "lat": "Nraanq en",
+        "de": "sie sind (Plural)"
+      },
+      {
+        "hy": "Ես չեմ",
+        "lat": "Yes chem",
+        "de": "ich bin nicht"
+      },
+      {
+        "hy": "Դու չես",
+        "lat": "Doo ches",
+        "de": "du bist nicht"
+      },
+      {
+        "hy": "Նա չէ",
+        "lat": "Naa che",
+        "de": "er ist nicht / sie ist nicht",
+        "aliases": [
+          "Naa chee"
+        ]
+      },
+      {
+        "hy": "Մենք չենք",
+        "lat": "Menq chenq",
+        "de": "wir sind nicht"
+      },
+      {
+        "hy": "Դուք չեք",
+        "lat": "Dooq cheq",
+        "de": "ihr seid nicht / Sie sind nicht"
+      },
+      {
+        "hy": "Նրանք չեն",
+        "lat": "Nraanq chen",
+        "de": "sie sind nicht (Plural)"
+      }
+    ]
+  },
+  {
+    "title": "Mögen & wollen",
+    "source": "Jaquelin",
+    "cards": [
+      {
+        "hy": "սիրել",
+        "lat": "sirel",
+        "de": "lieben / mögen"
+      },
+      {
+        "hy": "Ես սիրում եմ",
+        "lat": "Yes sirum em",
+        "de": "ich mag"
+      },
+      {
+        "hy": "Ես չեմ սիրում",
+        "lat": "Yes chem sirum",
+        "de": "ich mag nicht"
+      },
+      {
+        "hy": "Ես ուզում եմ",
+        "lat": "Yes oozoom em",
+        "de": "ich will"
+      },
+      {
+        "hy": "Ես չեմ ուզում",
+        "lat": "Yes chem oozoom",
+        "de": "ich will nicht"
+      },
+      {
+        "hy": "Ես ունեմ",
+        "lat": "Yes oonem",
+        "de": "ich habe"
+      },
+      {
+        "hy": "Ես չունեմ",
+        "lat": "Yes choonem",
+        "de": "ich habe nicht"
+      },
+      {
+        "hy": "այո",
+        "lat": "ayo",
+        "de": "ja"
+      },
+      {
+        "hy": "ոչ",
+        "lat": "voch",
+        "de": "nein"
+      },
+      {
+        "hy": "ու",
+        "lat": "oo",
+        "de": "und"
+      },
+      {
+        "hy": "բայց",
+        "lat": "bayts",
+        "de": "aber"
+      },
+      {
+        "hy": "որովհետև",
+        "lat": "vorovhetev",
+        "de": "weil"
+      }
+    ]
+  },
+  {
+    "title": "In Bewegung",
+    "source": "Jaquelin",
+    "cards": [
+      {
+        "hy": "գրել",
+        "lat": "grel",
+        "de": "schreiben"
+      },
+      {
+        "hy": "կարդալ",
+        "lat": "kardal",
+        "de": "lesen"
+      },
+      {
+        "hy": "խոսել",
+        "lat": "khosel",
+        "de": "sprechen"
+      },
+      {
+        "hy": "քայլել",
+        "lat": "qaylel",
+        "de": "zu Fuß gehen"
+      },
+      {
+        "hy": "սովորել",
+        "lat": "sovorel",
+        "de": "lernen"
+      },
+      {
+        "hy": "սովորեցնել",
+        "lat": "sovoretsnel",
+        "de": "unterrichten"
+      },
+      {
+        "hy": "աշխատել",
+        "lat": "ashkhatel",
+        "de": "arbeiten"
+      },
+      {
+        "hy": "նկարել",
+        "lat": "nkarel",
+        "de": "zeichnen"
+      },
+      {
+        "hy": "երգել",
+        "lat": "yerqel",
+        "de": "singen"
+      },
+      {
+        "hy": "նվագել",
+        "lat": "nvakel",
+        "de": "Musik spielen"
+      },
+      {
+        "hy": "պարել",
+        "lat": "parel",
+        "de": "tanzen"
+      },
+      {
+        "hy": "լողալ",
+        "lat": "loghal",
+        "de": "schwimmen"
+      },
+      {
+        "hy": "լողանալ",
+        "lat": "loghanal",
+        "de": "baden"
+      },
+      {
+        "hy": "հեծանիվ քշել",
+        "lat": "hetsaneev qshel",
+        "de": "Fahrrad fahren"
+      }
+    ]
+  },
+  {
+    "title": "Farben & Geschmack",
+    "source": "Jaquelin",
+    "cards": [
+      {
+        "hy": "կարմիր",
+        "lat": "karmeer",
+        "de": "rot"
+      },
+      {
+        "hy": "դեղին",
+        "lat": "degheen",
+        "de": "gelb"
+      },
+      {
+        "hy": "կանաչ",
+        "lat": "kanach",
+        "de": "grün"
+      },
+      {
+        "hy": "կապույտ",
+        "lat": "kapooyt",
+        "de": "blau"
+      },
+      {
+        "hy": "սպիտակ",
+        "lat": "speetak",
+        "de": "weiß"
+      },
+      {
+        "hy": "սև",
+        "lat": "sev",
+        "de": "schwarz"
+      },
+      {
+        "hy": "խնձոր",
+        "lat": "khndzor",
+        "de": "Apfel"
+      },
+      {
+        "hy": "հաց",
+        "lat": "hats",
+        "de": "Brot"
+      },
+      {
+        "hy": "սուրճ",
+        "lat": "soorj",
+        "de": "Kaffee"
+      },
+      {
+        "hy": "դառը",
+        "lat": "dar",
+        "de": "bitter"
+      },
+      {
+        "hy": "քաղցր",
+        "lat": "qaghtser",
+        "de": "süß"
+      },
+      {
+        "hy": "թթու",
+        "lat": "tetoo",
+        "de": "sauer"
+      },
+      {
+        "hy": "համեղ",
+        "lat": "hamegh",
+        "de": "lecker"
+      }
+    ]
+  },
+  {
+    "title": "Gegensätze",
+    "source": "Jaquelin",
+    "cards": [
+      {
+        "hy": "շատ",
+        "lat": "shat",
+        "de": "viel"
+      },
+      {
+        "hy": "քիչ",
+        "lat": "qich",
+        "de": "wenig"
+      },
+      {
+        "hy": "մեծ",
+        "lat": "mets",
+        "de": "groß"
+      },
+      {
+        "hy": "փոքր",
+        "lat": "poqr",
+        "de": "klein"
+      },
+      {
+        "hy": "էժան",
+        "lat": "ejan",
+        "de": "billig"
+      },
+      {
+        "hy": "թանկ",
+        "lat": "tank",
+        "de": "teuer"
+      },
+      {
+        "hy": "հեշտ",
+        "lat": "hesht",
+        "de": "leicht (einfach)"
+      },
+      {
+        "hy": "դժվար",
+        "lat": "djvar",
+        "de": "schwierig"
+      },
+      {
+        "hy": "հարմար",
+        "lat": "harmar",
+        "de": "bequem"
+      },
+      {
+        "hy": "անհարմար",
+        "lat": "anharmar",
+        "de": "unbequem"
+      },
+      {
+        "hy": "լավ",
+        "lat": "lav",
+        "de": "gut"
+      },
+      {
+        "hy": "վատ",
+        "lat": "vat",
+        "de": "schlecht"
+      },
+      {
+        "hy": "ուժեղ",
+        "lat": "oojegh",
+        "de": "stark"
+      },
+      {
+        "hy": "գեղեցիկ",
+        "lat": "geghetsiq",
+        "de": "schön"
+      }
+    ]
+  },
+  {
+    "title": "Länder & Sprachen",
+    "source": "Jaquelin",
+    "cards": [
+      {
+        "hy": "Հայաստան",
+        "lat": "Hayastan",
+        "de": "Armenien"
+      },
+      {
+        "hy": "հայերեն",
+        "lat": "Hayeren",
+        "de": "Armenisch"
+      },
+      {
+        "hy": "հայ",
+        "lat": "Hay",
+        "de": "Armenier"
+      },
+      {
+        "hy": "Ռուսաստան",
+        "lat": "Roosastan",
+        "de": "Russland"
+      },
+      {
+        "hy": "ռուսերեն",
+        "lat": "Rooseren",
+        "de": "Russisch"
+      },
+      {
+        "hy": "ռուս",
+        "lat": "Roos",
+        "de": "Russe"
+      },
+      {
+        "hy": "Գերմանիա",
+        "lat": "Germania",
+        "de": "Deutschland"
+      },
+      {
+        "hy": "գերմաներեն",
+        "lat": "Germaneren",
+        "de": "Deutsch"
+      },
+      {
+        "hy": "գերմանացի",
+        "lat": "Germanatsi",
+        "de": "Deutscher"
+      },
+      {
+        "hy": "Ես Գերմանիայից եմ",
+        "lat": "Yes Germania-its em",
+        "de": "ich komme aus Deutschland"
+      },
+      {
+        "hy": "Ես Գերմանիայում եմ",
+        "lat": "Yes Germania-oom em",
+        "de": "ich bin in Deutschland"
+      }
+    ]
+  },
+  {
+    "title": "Meine Woche",
+    "source": "Jaquelin",
+    "cards": [
+      {
+        "hy": "երկուշաբթի",
+        "lat": "Yerkoo shaptee",
+        "de": "Montag"
+      },
+      {
+        "hy": "երեքշաբթի",
+        "lat": "Yereq shaptee",
+        "de": "Dienstag"
+      },
+      {
+        "hy": "չորեքշաբթի",
+        "lat": "Choreq shaptee",
+        "de": "Mittwoch"
+      },
+      {
+        "hy": "հինգշաբթի",
+        "lat": "Hing shaptee",
+        "de": "Donnerstag"
+      },
+      {
+        "hy": "ուրբաթ",
+        "lat": "oorpat",
+        "de": "Freitag"
+      },
+      {
+        "hy": "շաբաթ",
+        "lat": "shapat",
+        "de": "Samstag / Woche"
+      },
+      {
+        "hy": "կիրակի",
+        "lat": "Keerakee",
+        "de": "Sonntag"
+      },
+      {
+        "hy": "ամեն օր",
+        "lat": "amen or",
+        "de": "jeden Tag"
+      },
+      {
+        "hy": "ամեն առավոտ",
+        "lat": "amen aravot",
+        "de": "jeden Morgen"
+      },
+      {
+        "hy": "ամեն երեկո",
+        "lat": "amen yereko",
+        "de": "jeden Abend"
+      },
+      {
+        "hy": "ամեն գիշեր",
+        "lat": "amen gisher",
+        "de": "jede Nacht"
+      },
+      {
+        "hy": "երբեմն",
+        "lat": "yerpemn",
+        "de": "manchmal"
+      },
+      {
+        "hy": "հիմա",
+        "lat": "hima",
+        "de": "jetzt"
+      }
+    ]
+  },
+  {
+    "title": "Im Alltag",
+    "source": "Jaquelin",
+    "cards": [
+      {
+        "hy": "նախաճաշ",
+        "lat": "nakhajash",
+        "de": "Frühstück"
+      },
+      {
+        "hy": "ճաշ",
+        "lat": "jash",
+        "de": "Mittagessen"
+      },
+      {
+        "hy": "ընթրիք",
+        "lat": "enteriq",
+        "de": "Abendessen"
+      },
+      {
+        "hy": "կերակուր",
+        "lat": "kerakoor",
+        "de": "Speise"
+      },
+      {
+        "hy": "միասին",
+        "lat": "miaseen",
+        "de": "zusammen"
+      },
+      {
+        "hy": "հետո",
+        "lat": "heto",
+        "de": "danach"
+      },
+      {
+        "hy": "նվեր",
+        "lat": "nver",
+        "de": "Geschenk"
+      },
+      {
+        "hy": "գրիչ",
+        "lat": "grich",
+        "de": "Stift"
+      },
+      {
+        "hy": "վարդ",
+        "lat": "vart",
+        "de": "Rose"
+      },
+      {
+        "hy": "դեմք",
+        "lat": "demq",
+        "de": "Gesicht"
+      },
+      {
+        "hy": "ձեռք",
+        "lat": "dzerq",
+        "de": "Hand"
+      },
+      {
+        "hy": "բնակարան",
+        "lat": "bnakaran",
+        "de": "Wohnung"
+      },
+      {
+        "hy": "հայելի",
+        "lat": "hayelee",
+        "de": "Spiegel"
+      },
+      {
+        "hy": "ննջարան",
+        "lat": "nnjaran",
+        "de": "Schlafzimmer"
+      }
+    ]
+  },
+  {
+    "title": "Kleine Sätze",
+    "source": "Jaquelin",
+    "cards": [
+      {
+        "hy": "Ես գրում եմ",
+        "lat": "Yes groom em",
+        "de": "ich schreibe"
+      },
+      {
+        "hy": "Ես չեմ գրում",
+        "lat": "Yes chem groom",
+        "de": "ich schreibe nicht"
+      },
+      {
+        "hy": "Ես կարդում եմ",
+        "lat": "Yes kaartoom em",
+        "de": "ich lese"
+      },
+      {
+        "hy": "Ես չեմ կարդում",
+        "lat": "Yes chem kaartoom",
+        "de": "ich lese nicht"
+      },
+      {
+        "hy": "Ես խոսում եմ",
+        "lat": "Yes khosoom em",
+        "de": "ich spreche"
+      },
+      {
+        "hy": "Ես չեմ խոսում",
+        "lat": "Yes chem khosoom",
+        "de": "ich spreche nicht"
+      },
+      {
+        "hy": "Ես քայլում եմ",
+        "lat": "Yes qaayloom em",
+        "de": "ich gehe zu Fuß"
+      },
+      {
+        "hy": "Ես սովորում եմ",
+        "lat": "Yes sovoroom em",
+        "de": "ich lerne"
+      },
+      {
+        "hy": "Ես լողում եմ",
+        "lat": "Yes loghoom em",
+        "de": "ich schwimme"
+      },
+      {
+        "hy": "Մի քիչ",
+        "lat": "Mi qich",
+        "de": "ein bisschen"
+      },
+      {
+        "hy": "Ժամը քանի՞սն է",
+        "lat": "Jam e qanisn e?",
+        "de": "Wie spät ist es?"
+      },
+      {
+        "hy": "Քանի՞ տարեկան ես",
+        "lat": "Qani tarekan es?",
+        "de": "Wie alt bist du?"
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 1",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "ինը",
+        "lat": "ine",
+        "de": "neun",
+        "approx": true
+      },
+      {
+        "hy": "քսան",
+        "lat": "qsan",
+        "de": "zwanzig",
+        "approx": true
+      },
+      {
+        "hy": "երեկ",
+        "lat": "yerek",
+        "de": "gestern",
+        "approx": true
+      },
+      {
+        "hy": "վաղը",
+        "lat": "vaghe",
+        "de": "morgen",
+        "approx": true
+      },
+      {
+        "hy": "արև",
+        "lat": "arev",
+        "de": "Sonne",
+        "approx": true
+      },
+      {
+        "hy": "ծիծաղել",
+        "lat": "tsitsaghel",
+        "de": "lachen",
+        "approx": true
+      },
+      {
+        "hy": "լսել",
+        "lat": "lsel",
+        "de": "hören",
+        "approx": true
+      },
+      {
+        "hy": "խմել",
+        "lat": "khmel",
+        "de": "trinken",
+        "approx": true
+      },
+      {
+        "hy": "գնել",
+        "lat": "gnel",
+        "de": "kaufen",
+        "approx": true
+      },
+      {
+        "hy": "վճարել",
+        "lat": "vcharel",
+        "de": "bezahlen",
+        "approx": true
+      },
+      {
+        "hy": "քնել",
+        "lat": "qnel",
+        "de": "schlafen",
+        "approx": true
+      },
+      {
+        "hy": "մտնել",
+        "lat": "mtnel",
+        "de": "eintreten",
+        "approx": true
+      },
+      {
+        "hy": "դուռ",
+        "lat": "door",
+        "de": "Tür",
+        "approx": true
+      },
+      {
+        "hy": "սենյակ",
+        "lat": "senyak",
+        "de": "Zimmer",
+        "approx": true
+      },
+      {
+        "hy": "փողոց",
+        "lat": "poghots",
+        "de": "Straße",
+        "approx": true
+      },
+      {
+        "hy": "խանութ",
+        "lat": "khanoot",
+        "de": "Geschäft",
+        "approx": true
+      },
+      {
+        "hy": "մեքենա",
+        "lat": "meqena",
+        "de": "Auto",
+        "approx": true
+      },
+      {
+        "hy": "ավտոբուս",
+        "lat": "avtoboos",
+        "de": "Bus",
+        "approx": true
+      },
+      {
+        "hy": "գնացք",
+        "lat": "gnatsq",
+        "de": "Zug",
+        "approx": true
+      },
+      {
+        "hy": "կայարան",
+        "lat": "kayaran",
+        "de": "Bahnhof",
+        "approx": true
+      },
+      {
+        "hy": "տոմս",
+        "lat": "toms",
+        "de": "Fahrkarte",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 2",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "ընտանիք",
+        "lat": "entaniq",
+        "de": "Familie",
+        "approx": true
+      },
+      {
+        "hy": "տղա",
+        "lat": "tgha",
+        "de": "Junge",
+        "approx": true
+      },
+      {
+        "hy": "տատիկ",
+        "lat": "tatik",
+        "de": "Oma",
+        "approx": true
+      },
+      {
+        "hy": "պապիկ",
+        "lat": "papik",
+        "de": "Opa",
+        "approx": true
+      },
+      {
+        "hy": "դաս",
+        "lat": "das",
+        "de": "Unterricht",
+        "approx": true
+      },
+      {
+        "hy": "մատիտ",
+        "lat": "matit",
+        "de": "Bleistift",
+        "approx": true
+      },
+      {
+        "hy": "աթոռ",
+        "lat": "ator",
+        "de": "Stuhl",
+        "approx": true
+      },
+      {
+        "hy": "պայուսակ",
+        "lat": "payoosak",
+        "de": "Tasche",
+        "approx": true
+      },
+      {
+        "hy": "կաթսա",
+        "lat": "katsa",
+        "de": "Kochtopf",
+        "approx": true
+      },
+      {
+        "hy": "բաժակ",
+        "lat": "bazhak",
+        "de": "Glas",
+        "approx": true
+      },
+      {
+        "hy": "միս",
+        "lat": "mis",
+        "de": "Fleisch",
+        "approx": true
+      },
+      {
+        "hy": "բրինձ",
+        "lat": "brindz",
+        "de": "Reis",
+        "approx": true
+      },
+      {
+        "hy": "սոխ",
+        "lat": "sokh",
+        "de": "Zwiebel",
+        "approx": true
+      },
+      {
+        "hy": "տանձ",
+        "lat": "tandz",
+        "de": "Birne",
+        "approx": true
+      },
+      {
+        "hy": "ծիրան",
+        "lat": "tsiran",
+        "de": "Aprikose",
+        "approx": true
+      },
+      {
+        "hy": "նուռ",
+        "lat": "noor",
+        "de": "Granatapfel",
+        "approx": true
+      },
+      {
+        "hy": "կիտրոն",
+        "lat": "kitron",
+        "de": "Zitrone",
+        "approx": true
+      },
+      {
+        "hy": "բանալի",
+        "lat": "banali",
+        "de": "Schlüssel",
+        "approx": true
+      },
+      {
+        "hy": "շուկա",
+        "lat": "shooka",
+        "de": "Markt",
+        "approx": true
+      },
+      {
+        "hy": "ցուրտ",
+        "lat": "tsoort",
+        "de": "kalt",
+        "approx": true
+      },
+      {
+        "hy": "ուրախ",
+        "lat": "oorakh",
+        "de": "froh",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 3",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "տխուր",
+        "lat": "tkhoor",
+        "de": "traurig",
+        "approx": true
+      },
+      {
+        "hy": "սոված",
+        "lat": "sovats",
+        "de": "hungrig",
+        "approx": true
+      },
+      {
+        "hy": "հոգնած",
+        "lat": "hognats",
+        "de": "müde",
+        "approx": true
+      },
+      {
+        "hy": "կանգնել",
+        "lat": "kangnel",
+        "de": "stehen",
+        "approx": true
+      },
+      {
+        "hy": "հարցնել",
+        "lat": "hartsnel",
+        "de": "fragen",
+        "approx": true
+      },
+      {
+        "hy": "պատասխանել",
+        "lat": "pataskhanel",
+        "de": "antworten",
+        "approx": true
+      },
+      {
+        "hy": "մոտենալ",
+        "lat": "motenal",
+        "de": "näherkommen",
+        "approx": true
+      },
+      {
+        "hy": "սպասել",
+        "lat": "spasel",
+        "de": "warten",
+        "approx": true
+      },
+      {
+        "hy": "մտածել",
+        "lat": "mtatsel",
+        "de": "denken",
+        "approx": true
+      },
+      {
+        "hy": "ուզել",
+        "lat": "oozel",
+        "de": "wollen",
+        "approx": true
+      },
+      {
+        "hy": "իմանալ",
+        "lat": "imanal",
+        "de": "wissen",
+        "approx": true
+      },
+      {
+        "hy": "հասկանալ",
+        "lat": "haskanal",
+        "de": "verstehen",
+        "approx": true
+      },
+      {
+        "hy": "հիշել",
+        "lat": "hishel",
+        "de": "erinnern",
+        "approx": true
+      },
+      {
+        "hy": "մոռանալ",
+        "lat": "moranal",
+        "de": "vergessen",
+        "approx": true
+      },
+      {
+        "hy": "վերցնել",
+        "lat": "vertsnel",
+        "de": "nehmen",
+        "approx": true
+      },
+      {
+        "hy": "թողնել",
+        "lat": "toghnel",
+        "de": "lassen",
+        "approx": true
+      },
+      {
+        "hy": "փնտրել",
+        "lat": "pntrel",
+        "de": "suchen",
+        "approx": true
+      },
+      {
+        "hy": "գետին",
+        "lat": "getin",
+        "de": "Boden",
+        "approx": true
+      },
+      {
+        "hy": "եղբայր",
+        "lat": "yeghbayr",
+        "de": "Bruder",
+        "approx": true
+      },
+      {
+        "hy": "աղջիկ",
+        "lat": "aghjik",
+        "de": "Mädchen",
+        "approx": true
+      },
+      {
+        "hy": "գիշեր",
+        "lat": "gisher",
+        "de": "Nacht",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 4",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "մայրաքաղաք",
+        "lat": "mayraqaghaq",
+        "de": "Hauptstadt",
+        "approx": true
+      },
+      {
+        "hy": "թանգարան",
+        "lat": "tangaran",
+        "de": "Museum",
+        "approx": true
+      },
+      {
+        "hy": "մոխրագույն",
+        "lat": "mokhragooyn",
+        "de": "grau",
+        "approx": true
+      },
+      {
+        "hy": "գլուխ",
+        "lat": "glookh",
+        "de": "Kopf",
+        "approx": true
+      },
+      {
+        "hy": "լեզու",
+        "lat": "lezoo",
+        "de": "Sprache",
+        "approx": true
+      },
+      {
+        "hy": "նամակ",
+        "lat": "namak",
+        "de": "Brief",
+        "approx": true
+      },
+      {
+        "hy": "համալսարան",
+        "lat": "hamalsaran",
+        "de": "Universität",
+        "approx": true
+      },
+      {
+        "hy": "զինվոր",
+        "lat": "zinvor",
+        "de": "Soldat",
+        "approx": true
+      },
+      {
+        "hy": "աստղ",
+        "lat": "astgh",
+        "de": "Stern",
+        "approx": true
+      },
+      {
+        "hy": "գյուղ",
+        "lat": "gyoogh",
+        "de": "Dorf",
+        "approx": true
+      },
+      {
+        "hy": "քույր",
+        "lat": "qooyr",
+        "de": "Schwester",
+        "approx": true
+      },
+      {
+        "hy": "պետություն",
+        "lat": "petootyoon",
+        "de": "Staat",
+        "approx": true
+      },
+      {
+        "hy": "շագանակագույն",
+        "lat": "shaganakagooyn",
+        "de": "braun",
+        "approx": true
+      },
+      {
+        "hy": "պատիվ",
+        "lat": "pativ",
+        "de": "Ehre",
+        "approx": true
+      },
+      {
+        "hy": "հանրագիտարան",
+        "lat": "hanragitaran",
+        "de": "Enzyklopädie",
+        "approx": true
+      },
+      {
+        "hy": "հայր",
+        "lat": "hayr",
+        "de": "Vater",
+        "approx": true
+      },
+      {
+        "hy": "երաժշտություն",
+        "lat": "yerazhshtootyoon",
+        "de": "Musik",
+        "approx": true
+      },
+      {
+        "hy": "կառուցվածք",
+        "lat": "karootsvatsq",
+        "de": "Struktur",
+        "approx": true
+      },
+      {
+        "hy": "ծառ",
+        "lat": "tsar",
+        "de": "Baum",
+        "approx": true
+      },
+      {
+        "hy": "ուղղանկյուն",
+        "lat": "ooghghankyoon",
+        "de": "Rechteck",
+        "approx": true
+      },
+      {
+        "hy": "տիկին",
+        "lat": "tikin",
+        "de": "Frau (Anrede)",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 5",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "բացահայտ",
+        "lat": "batsahayt",
+        "de": "offensichtlich",
+        "approx": true
+      },
+      {
+        "hy": "անվճար",
+        "lat": "anvchar",
+        "de": "gratis",
+        "approx": true
+      },
+      {
+        "hy": "կղզի",
+        "lat": "kghzi",
+        "de": "Insel",
+        "approx": true
+      },
+      {
+        "hy": "սեր",
+        "lat": "ser",
+        "de": "Liebe",
+        "approx": true
+      },
+      {
+        "hy": "պարոն",
+        "lat": "paron",
+        "de": "Herr",
+        "approx": true
+      },
+      {
+        "hy": "ենթադրել",
+        "lat": "yentadrel",
+        "de": "vermuten",
+        "approx": true
+      },
+      {
+        "hy": "զարգացում",
+        "lat": "zargatsoom",
+        "de": "Entwicklung",
+        "approx": true
+      },
+      {
+        "hy": "արևմուտք",
+        "lat": "arevmootq",
+        "de": "Westen",
+        "approx": true
+      },
+      {
+        "hy": "արյուն",
+        "lat": "aryoon",
+        "de": "Blut",
+        "approx": true
+      },
+      {
+        "hy": "թարգմանել",
+        "lat": "targmanel",
+        "de": "übersetzen",
+        "approx": true
+      },
+      {
+        "hy": "հագուստ",
+        "lat": "hagoost",
+        "de": "Kleidung",
+        "approx": true
+      },
+      {
+        "hy": "բանտ",
+        "lat": "bant",
+        "de": "Gefängnis",
+        "approx": true
+      },
+      {
+        "hy": "հեղինակություն",
+        "lat": "heghinakootyoon",
+        "de": "Prestige",
+        "approx": true
+      },
+      {
+        "hy": "արքա",
+        "lat": "arqa",
+        "de": "König",
+        "approx": true
+      },
+      {
+        "hy": "խաչ",
+        "lat": "khach",
+        "de": "Kreuz",
+        "approx": true
+      },
+      {
+        "hy": "անտառ",
+        "lat": "antar",
+        "de": "Wald",
+        "approx": true
+      },
+      {
+        "hy": "բույս",
+        "lat": "booys",
+        "de": "Pflanze",
+        "approx": true
+      },
+      {
+        "hy": "նստել",
+        "lat": "nstel",
+        "de": "sitzen",
+        "approx": true
+      },
+      {
+        "hy": "գետ",
+        "lat": "get",
+        "de": "Fluss",
+        "approx": true
+      },
+      {
+        "hy": "լեռ",
+        "lat": "ler",
+        "de": "Berg",
+        "approx": true
+      },
+      {
+        "hy": "բնակվել",
+        "lat": "bnakvel",
+        "de": "wohnen",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 6",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "հարց",
+        "lat": "harts",
+        "de": "Frage",
+        "approx": true
+      },
+      {
+        "hy": "կրակ",
+        "lat": "krak",
+        "de": "Feuer",
+        "approx": true
+      },
+      {
+        "hy": "աստված",
+        "lat": "astvats",
+        "de": "Gott",
+        "approx": true
+      },
+      {
+        "hy": "այգի",
+        "lat": "aygi",
+        "de": "Park",
+        "approx": true
+      },
+      {
+        "hy": "բառ",
+        "lat": "bar",
+        "de": "Wort",
+        "approx": true
+      },
+      {
+        "hy": "գույն",
+        "lat": "gooyn",
+        "de": "Farbe",
+        "approx": true
+      },
+      {
+        "hy": "ծով",
+        "lat": "tsov",
+        "de": "Meer",
+        "approx": true
+      },
+      {
+        "hy": "որբ",
+        "lat": "vorb",
+        "de": "Waise",
+        "approx": true
+      },
+      {
+        "hy": "եղանակ",
+        "lat": "yeghanak",
+        "de": "Wetter",
+        "approx": true
+      },
+      {
+        "hy": "ուտել",
+        "lat": "ootel",
+        "de": "essen",
+        "approx": true
+      },
+      {
+        "hy": "նավ",
+        "lat": "nav",
+        "de": "Schiff",
+        "approx": true
+      },
+      {
+        "hy": "կտրել",
+        "lat": "ktrel",
+        "de": "schneiden",
+        "approx": true
+      },
+      {
+        "hy": "առավոտ",
+        "lat": "aravot",
+        "de": "Morgen",
+        "approx": true
+      },
+      {
+        "hy": "երեսուն",
+        "lat": "yeresoon",
+        "de": "dreißig",
+        "approx": true
+      },
+      {
+        "hy": "ափ",
+        "lat": "ap",
+        "de": "Ufer",
+        "approx": true
+      },
+      {
+        "hy": "երեկո",
+        "lat": "yereko",
+        "de": "Abend",
+        "approx": true
+      },
+      {
+        "hy": "ոսկի",
+        "lat": "voski",
+        "de": "Gold",
+        "approx": true
+      },
+      {
+        "hy": "մահ",
+        "lat": "mah",
+        "de": "Tod",
+        "approx": true
+      },
+      {
+        "hy": "մարտ",
+        "lat": "mart",
+        "de": "März",
+        "approx": true
+      },
+      {
+        "hy": "ուղի",
+        "lat": "ooghi",
+        "de": "Weg",
+        "approx": true
+      },
+      {
+        "hy": "կրոն",
+        "lat": "kron",
+        "de": "Religion",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 7",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "ֆակուլտետ",
+        "lat": "fakooltet",
+        "de": "Fakultät",
+        "approx": true
+      },
+      {
+        "hy": "քար",
+        "lat": "qar",
+        "de": "Stein",
+        "approx": true
+      },
+      {
+        "hy": "ձուկ",
+        "lat": "dzook",
+        "de": "Fisch",
+        "approx": true
+      },
+      {
+        "hy": "ձու",
+        "lat": "dzoo",
+        "de": "Ei",
+        "approx": true
+      },
+      {
+        "hy": "տեսություն",
+        "lat": "tesootyoon",
+        "de": "Theorie",
+        "approx": true
+      },
+      {
+        "hy": "տասնամյակ",
+        "lat": "tasnamyak",
+        "de": "Jahrzehnt",
+        "approx": true
+      },
+      {
+        "hy": "դրամ",
+        "lat": "dram",
+        "de": "Dram",
+        "approx": true
+      },
+      {
+        "hy": "լիճ",
+        "lat": "lich",
+        "de": "See",
+        "approx": true
+      },
+      {
+        "hy": "սեպտեմբեր",
+        "lat": "september",
+        "de": "September",
+        "approx": true
+      },
+      {
+        "hy": "հայրենիք",
+        "lat": "hayreniq",
+        "de": "Heimat",
+        "approx": true
+      },
+      {
+        "hy": "հանրապետություն",
+        "lat": "hanrapetootyoon",
+        "de": "Republik",
+        "approx": true
+      },
+      {
+        "hy": "սիրտ",
+        "lat": "sirt",
+        "de": "Herz",
+        "approx": true
+      },
+      {
+        "hy": "փող",
+        "lat": "pogh",
+        "de": "Geld",
+        "approx": true
+      },
+      {
+        "hy": "գազ",
+        "lat": "gaz",
+        "de": "Gas",
+        "approx": true
+      },
+      {
+        "hy": "տեխնիկա",
+        "lat": "tekhnika",
+        "de": "Technik",
+        "approx": true
+      },
+      {
+        "hy": "կատու",
+        "lat": "katoo",
+        "de": "Katze",
+        "approx": true
+      },
+      {
+        "hy": "գինի",
+        "lat": "gini",
+        "de": "Wein",
+        "approx": true
+      },
+      {
+        "hy": "խաղաղություն",
+        "lat": "khaghaghootyoon",
+        "de": "Frieden",
+        "approx": true
+      },
+      {
+        "hy": "թերթ",
+        "lat": "tert",
+        "de": "Zeitung",
+        "approx": true
+      },
+      {
+        "hy": "տարր",
+        "lat": "tarr",
+        "de": "Element",
+        "approx": true
+      },
+      {
+        "hy": "ճյուղ",
+        "lat": "chyoogh",
+        "de": "Ast",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 8",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "երկինք",
+        "lat": "yerkinq",
+        "de": "Himmel",
+        "approx": true
+      },
+      {
+        "hy": "կամուրջ",
+        "lat": "kamoorj",
+        "de": "Brücke",
+        "approx": true
+      },
+      {
+        "hy": "նավահանգիստ",
+        "lat": "navahangist",
+        "de": "Hafen",
+        "approx": true
+      },
+      {
+        "hy": "անձրև",
+        "lat": "andzrev",
+        "de": "Regen",
+        "approx": true
+      },
+      {
+        "hy": "հարստություն",
+        "lat": "harstootyoon",
+        "de": "Reichtum",
+        "approx": true
+      },
+      {
+        "hy": "առած",
+        "lat": "arats",
+        "de": "Sprichwort",
+        "approx": true
+      },
+      {
+        "hy": "շուն",
+        "lat": "shoon",
+        "de": "Hund",
+        "approx": true
+      },
+      {
+        "hy": "օդ",
+        "lat": "od",
+        "de": "Luft",
+        "approx": true
+      },
+      {
+        "hy": "հունիս",
+        "lat": "hoonis",
+        "de": "Juni",
+        "approx": true
+      },
+      {
+        "hy": "թեմա",
+        "lat": "tema",
+        "de": "Thema",
+        "approx": true
+      },
+      {
+        "hy": "օդանավակայան",
+        "lat": "odanavakayan",
+        "de": "Flughafen",
+        "approx": true
+      },
+      {
+        "hy": "իսպաներեն",
+        "lat": "ispaneren",
+        "de": "Spanisch",
+        "approx": true
+      },
+      {
+        "hy": "ռեակցիա",
+        "lat": "reaktsia",
+        "de": "Reaktion",
+        "approx": true
+      },
+      {
+        "hy": "տրամագիծ",
+        "lat": "tramagits",
+        "de": "Durchmesser",
+        "approx": true
+      },
+      {
+        "hy": "թեյ",
+        "lat": "tey",
+        "de": "Tee",
+        "approx": true
+      },
+      {
+        "hy": "աղ",
+        "lat": "agh",
+        "de": "Salz",
+        "approx": true
+      },
+      {
+        "hy": "ձյուն",
+        "lat": "dzyoon",
+        "de": "Schnee",
+        "approx": true
+      },
+      {
+        "hy": "ցուցահանդես",
+        "lat": "tsootsahandes",
+        "de": "Ausstellung",
+        "approx": true
+      },
+      {
+        "hy": "պապ",
+        "lat": "pap",
+        "de": "Großvater",
+        "approx": true
+      },
+      {
+        "hy": "մայիս",
+        "lat": "mayis",
+        "de": "Mai",
+        "approx": true
+      },
+      {
+        "hy": "հոկտեմբեր",
+        "lat": "hoktember",
+        "de": "Oktober",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 9",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "տիեզերք",
+        "lat": "tiezerq",
+        "de": "Universum",
+        "approx": true
+      },
+      {
+        "hy": "սեղան",
+        "lat": "seghan",
+        "de": "Tisch",
+        "approx": true
+      },
+      {
+        "hy": "ծավալ",
+        "lat": "tsaval",
+        "de": "Volumen",
+        "approx": true
+      },
+      {
+        "hy": "թռչուն",
+        "lat": "trchoon",
+        "de": "Vogel",
+        "approx": true
+      },
+      {
+        "hy": "հուլիս",
+        "lat": "hoolis",
+        "de": "Juli",
+        "approx": true
+      },
+      {
+        "hy": "կլիմա",
+        "lat": "klima",
+        "de": "Klima",
+        "approx": true
+      },
+      {
+        "hy": "հյուրանոց",
+        "lat": "hyooranots",
+        "de": "Hotel",
+        "approx": true
+      },
+      {
+        "hy": "պորտուգալական",
+        "lat": "portoogalakan",
+        "de": "portugiesisch (Herkunft)",
+        "approx": true
+      },
+      {
+        "hy": "դահլիճ",
+        "lat": "dahlich",
+        "de": "Halle",
+        "approx": true
+      },
+      {
+        "hy": "ձի",
+        "lat": "dzi",
+        "de": "Pferd",
+        "approx": true
+      },
+      {
+        "hy": "ամառ",
+        "lat": "amar",
+        "de": "Sommer",
+        "approx": true
+      },
+      {
+        "hy": "արջ",
+        "lat": "arj",
+        "de": "Bär",
+        "approx": true
+      },
+      {
+        "hy": "մոտիկ",
+        "lat": "motik",
+        "de": "nah",
+        "approx": true
+      },
+      {
+        "hy": "թագավորություն",
+        "lat": "tagavorootyoon",
+        "de": "Königreich",
+        "approx": true
+      },
+      {
+        "hy": "վրացի",
+        "lat": "vratsi",
+        "de": "Georgier",
+        "approx": true
+      },
+      {
+        "hy": "աչք",
+        "lat": "achq",
+        "de": "Auge",
+        "approx": true
+      },
+      {
+        "hy": "մթնոլորտ",
+        "lat": "mtnolort",
+        "de": "Atmosphäre",
+        "approx": true
+      },
+      {
+        "hy": "պատ",
+        "lat": "pat",
+        "de": "Wand",
+        "approx": true
+      },
+      {
+        "hy": "բուժքույր",
+        "lat": "boozhqooyr",
+        "de": "Krankenschwester",
+        "approx": true
+      },
+      {
+        "hy": "հունվար",
+        "lat": "hoonvar",
+        "de": "Januar",
+        "approx": true
+      },
+      {
+        "hy": "կաթ",
+        "lat": "kat",
+        "de": "Milch",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 10",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "ապրիլ",
+        "lat": "april",
+        "de": "April",
+        "approx": true
+      },
+      {
+        "hy": "քամի",
+        "lat": "qami",
+        "de": "Wind",
+        "approx": true
+      },
+      {
+        "hy": "նոյեմբեր",
+        "lat": "noyember",
+        "de": "November",
+        "approx": true
+      },
+      {
+        "hy": "համակարգիչ",
+        "lat": "hamakargich",
+        "de": "Computer",
+        "approx": true
+      },
+      {
+        "hy": "ինքնաթիռ",
+        "lat": "inqnatir",
+        "de": "Flugzeug",
+        "approx": true
+      },
+      {
+        "hy": "տենդ",
+        "lat": "tend",
+        "de": "Fieber",
+        "approx": true
+      },
+      {
+        "hy": "բամբակ",
+        "lat": "bambak",
+        "de": "Baumwolle",
+        "approx": true
+      },
+      {
+        "hy": "զանգ",
+        "lat": "zang",
+        "de": "Anruf / Glocke",
+        "approx": true
+      },
+      {
+        "hy": "ուրվական",
+        "lat": "oorvakan",
+        "de": "Gespenst",
+        "approx": true
+      },
+      {
+        "hy": "քառանկյուն",
+        "lat": "qarankyoon",
+        "de": "Viereck",
+        "approx": true
+      },
+      {
+        "hy": "հուն",
+        "lat": "hoon",
+        "de": "Flussbett",
+        "approx": true
+      },
+      {
+        "hy": "բողոք",
+        "lat": "boghoq",
+        "de": "Protest",
+        "approx": true
+      },
+      {
+        "hy": "փետրվար",
+        "lat": "petrvar",
+        "de": "Februar",
+        "approx": true
+      },
+      {
+        "hy": "պատուհան",
+        "lat": "patoohan",
+        "de": "Fenster",
+        "approx": true
+      },
+      {
+        "hy": "պտուղ",
+        "lat": "ptoogh",
+        "de": "Frucht",
+        "approx": true
+      },
+      {
+        "hy": "փայտ",
+        "lat": "payt",
+        "de": "Holz",
+        "approx": true
+      },
+      {
+        "hy": "մետաղ",
+        "lat": "metagh",
+        "de": "Metall",
+        "approx": true
+      },
+      {
+        "hy": "թույն",
+        "lat": "tooyn",
+        "de": "Gift",
+        "approx": true
+      },
+      {
+        "hy": "մենամարտ",
+        "lat": "menamart",
+        "de": "Zweikampf",
+        "approx": true
+      },
+      {
+        "hy": "գարուն",
+        "lat": "garoon",
+        "de": "Frühling",
+        "approx": true
+      },
+      {
+        "hy": "աշուն",
+        "lat": "ashoon",
+        "de": "Herbst",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 11",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "գարեջուր",
+        "lat": "garejoor",
+        "de": "Bier",
+        "approx": true
+      },
+      {
+        "hy": "դեղատուն",
+        "lat": "deghatoon",
+        "de": "Apotheke",
+        "approx": true
+      },
+      {
+        "hy": "քիմիա",
+        "lat": "qimia",
+        "de": "Chemie",
+        "approx": true
+      },
+      {
+        "hy": "օգոստոս",
+        "lat": "ogostos",
+        "de": "August",
+        "approx": true
+      },
+      {
+        "hy": "գերեզմանոց",
+        "lat": "gerezmanots",
+        "de": "Friedhof",
+        "approx": true
+      },
+      {
+        "hy": "ծաղիկ",
+        "lat": "tsaghik",
+        "de": "Blume",
+        "approx": true
+      },
+      {
+        "hy": "թթվածին",
+        "lat": "ttvatsin",
+        "de": "Sauerstoff",
+        "approx": true
+      },
+      {
+        "hy": "թև",
+        "lat": "tev",
+        "de": "Flügel",
+        "approx": true
+      },
+      {
+        "hy": "պանիր",
+        "lat": "panir",
+        "de": "Käse",
+        "approx": true
+      },
+      {
+        "hy": "շոկոլադ",
+        "lat": "shokolad",
+        "de": "Schokolade",
+        "approx": true
+      },
+      {
+        "hy": "թուղթ",
+        "lat": "tooght",
+        "de": "Papier",
+        "approx": true
+      },
+      {
+        "hy": "հոգնակի",
+        "lat": "hognaki",
+        "de": "Mehrzahl",
+        "approx": true
+      },
+      {
+        "hy": "բուրգ",
+        "lat": "boorg",
+        "de": "Pyramide",
+        "approx": true
+      },
+      {
+        "hy": "բաղաձայն",
+        "lat": "baghadzayn",
+        "de": "Konsonant",
+        "approx": true
+      },
+      {
+        "hy": "ներկ",
+        "lat": "nerk",
+        "de": "Farbe (Anstrich)",
+        "approx": true
+      },
+      {
+        "hy": "երկաթ",
+        "lat": "yerkat",
+        "de": "Eisen",
+        "approx": true
+      },
+      {
+        "hy": "արծաթ",
+        "lat": "artsat",
+        "de": "Silber",
+        "approx": true
+      },
+      {
+        "hy": "դեկտեմբեր",
+        "lat": "dektember",
+        "de": "Dezember",
+        "approx": true
+      },
+      {
+        "hy": "մաշկ",
+        "lat": "mashk",
+        "de": "Haut",
+        "approx": true
+      },
+      {
+        "hy": "կոշիկ",
+        "lat": "koshik",
+        "de": "Schuh",
+        "approx": true
+      },
+      {
+        "hy": "մեղր",
+        "lat": "meghr",
+        "de": "Honig",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 12",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "հոգեբանություն",
+        "lat": "hogebanootyoon",
+        "de": "Psychologie",
+        "approx": true
+      },
+      {
+        "hy": "հավատ",
+        "lat": "havat",
+        "de": "Glaube",
+        "approx": true
+      },
+      {
+        "hy": "նավթ",
+        "lat": "navt",
+        "de": "Erdöl",
+        "approx": true
+      },
+      {
+        "hy": "քանակ",
+        "lat": "qanak",
+        "de": "Menge",
+        "approx": true
+      },
+      {
+        "hy": "հումք",
+        "lat": "hoomq",
+        "de": "Rohstoff",
+        "approx": true
+      },
+      {
+        "hy": "արծիվ",
+        "lat": "artsiv",
+        "de": "Adler",
+        "approx": true
+      },
+      {
+        "hy": "գավառ",
+        "lat": "gavar",
+        "de": "Provinz",
+        "approx": true
+      },
+      {
+        "hy": "շեղ",
+        "lat": "shegh",
+        "de": "schräg",
+        "approx": true
+      },
+      {
+        "hy": "շաքար",
+        "lat": "shaqar",
+        "de": "Zucker",
+        "approx": true
+      },
+      {
+        "hy": "կարագ",
+        "lat": "karag",
+        "de": "Butter",
+        "approx": true
+      },
+      {
+        "hy": "դանակ",
+        "lat": "danak",
+        "de": "Messer",
+        "approx": true
+      },
+      {
+        "hy": "հավ",
+        "lat": "hav",
+        "de": "Huhn",
+        "approx": true
+      },
+      {
+        "hy": "մուրճ",
+        "lat": "moorch",
+        "de": "Hammer",
+        "approx": true
+      },
+      {
+        "hy": "առողջություն",
+        "lat": "aroghjootyoon",
+        "de": "Gesundheit",
+        "approx": true
+      },
+      {
+        "hy": "պողպատ",
+        "lat": "poghpat",
+        "de": "Stahl",
+        "approx": true
+      },
+      {
+        "hy": "չինարեն",
+        "lat": "chinaren",
+        "de": "Chinesisch",
+        "approx": true
+      },
+      {
+        "hy": "դրոշ",
+        "lat": "drosh",
+        "de": "Flagge",
+        "approx": true
+      },
+      {
+        "hy": "գլխացավ",
+        "lat": "glkhatsav",
+        "de": "Kopfschmerz",
+        "approx": true
+      },
+      {
+        "hy": "հազարամյակ",
+        "lat": "hazaramyak",
+        "de": "Jahrtausend",
+        "approx": true
+      },
+      {
+        "hy": "ծնողներ",
+        "lat": "tsnoghner",
+        "de": "Eltern",
+        "approx": true
+      },
+      {
+        "hy": "սովորություն",
+        "lat": "sovorootyoon",
+        "de": "Gewohnheit",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 13",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "օրագիր",
+        "lat": "oragir",
+        "de": "Tagebuch",
+        "approx": true
+      },
+      {
+        "hy": "ավազան",
+        "lat": "avazan",
+        "de": "Becken",
+        "approx": true
+      },
+      {
+        "hy": "բյուջե",
+        "lat": "byooje",
+        "de": "Budget",
+        "approx": true
+      },
+      {
+        "hy": "ծնել",
+        "lat": "tsnel",
+        "de": "gebären",
+        "approx": true
+      },
+      {
+        "hy": "պարսկերեն",
+        "lat": "parskeren",
+        "de": "Persisch",
+        "approx": true
+      },
+      {
+        "hy": "խաղող",
+        "lat": "khaghogh",
+        "de": "Weintrauben",
+        "approx": true
+      },
+      {
+        "hy": "վիշապ",
+        "lat": "vishap",
+        "de": "Drache",
+        "approx": true
+      },
+      {
+        "hy": "ոտք",
+        "lat": "votq",
+        "de": "Bein / Fuß",
+        "approx": true
+      },
+      {
+        "hy": "անապատ",
+        "lat": "anapat",
+        "de": "Wüste",
+        "approx": true
+      },
+      {
+        "hy": "ավազ",
+        "lat": "avaz",
+        "de": "Sand",
+        "approx": true
+      },
+      {
+        "hy": "կաղնի",
+        "lat": "kaghni",
+        "de": "Eiche",
+        "approx": true
+      },
+      {
+        "hy": "այծ",
+        "lat": "ayts",
+        "de": "Ziege",
+        "approx": true
+      },
+      {
+        "hy": "ձմեռ",
+        "lat": "dzmer",
+        "de": "Winter",
+        "approx": true
+      },
+      {
+        "hy": "հեռախոս",
+        "lat": "herakhos",
+        "de": "Telefon",
+        "approx": true
+      },
+      {
+        "hy": "ալյուր",
+        "lat": "alyoor",
+        "de": "Mehl",
+        "approx": true
+      },
+      {
+        "hy": "շիշ",
+        "lat": "shish",
+        "de": "Flasche",
+        "approx": true
+      },
+      {
+        "hy": "դեսպանատուն",
+        "lat": "despanatoon",
+        "de": "Botschaft",
+        "approx": true
+      },
+      {
+        "hy": "փուռ",
+        "lat": "poor",
+        "de": "Bäckerei",
+        "approx": true
+      },
+      {
+        "hy": "կեսգիշեր",
+        "lat": "kesgisher",
+        "de": "Mitternacht",
+        "approx": true
+      },
+      {
+        "hy": "պղպեղ",
+        "lat": "pghpegh",
+        "de": "Pfeffer",
+        "approx": true
+      },
+      {
+        "hy": "հավասարություն",
+        "lat": "havasarootyoon",
+        "de": "Gleichheit",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 14",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "հրամայական",
+        "lat": "hramayakan",
+        "de": "Imperativ",
+        "approx": true
+      },
+      {
+        "hy": "տափաստան",
+        "lat": "tapastan",
+        "de": "Steppe",
+        "approx": true
+      },
+      {
+        "hy": "վերանորոգում",
+        "lat": "veranorogoom",
+        "de": "Reparatur",
+        "approx": true
+      },
+      {
+        "hy": "մատ",
+        "lat": "mat",
+        "de": "Finger",
+        "approx": true
+      },
+      {
+        "hy": "ժխտական",
+        "lat": "zhkhtakan",
+        "de": "verneinend",
+        "approx": true
+      },
+      {
+        "hy": "վարունգ",
+        "lat": "varoong",
+        "de": "Gurke",
+        "approx": true
+      },
+      {
+        "hy": "գայլ",
+        "lat": "gayl",
+        "de": "Wolf",
+        "approx": true
+      },
+      {
+        "hy": "մազ",
+        "lat": "maz",
+        "de": "Haar",
+        "approx": true
+      },
+      {
+        "hy": "աղվես",
+        "lat": "aghves",
+        "de": "Fuchs",
+        "approx": true
+      },
+      {
+        "hy": "սեռ",
+        "lat": "ser",
+        "de": "Geschlecht",
+        "approx": true
+      },
+      {
+        "hy": "մոմ",
+        "lat": "mom",
+        "de": "Kerze",
+        "approx": true
+      },
+      {
+        "hy": "աղքատություն",
+        "lat": "aghqatootyoon",
+        "de": "Armut",
+        "approx": true
+      },
+      {
+        "hy": "գդալ",
+        "lat": "gdal",
+        "de": "Löffel",
+        "approx": true
+      },
+      {
+        "hy": "ֆիզիկա",
+        "lat": "fizika",
+        "de": "Physik",
+        "approx": true
+      },
+      {
+        "hy": "անիվ",
+        "lat": "aniv",
+        "de": "Rad",
+        "approx": true
+      },
+      {
+        "hy": "պղինձ",
+        "lat": "pghindz",
+        "de": "Kupfer",
+        "approx": true
+      },
+      {
+        "hy": "եղջյուր",
+        "lat": "yeghjyoor",
+        "de": "Horn",
+        "approx": true
+      },
+      {
+        "hy": "բալետ",
+        "lat": "balet",
+        "de": "Ballett",
+        "approx": true
+      },
+      {
+        "hy": "էլեկտրականություն",
+        "lat": "elektrakanootyoon",
+        "de": "Elektrizität",
+        "approx": true
+      },
+      {
+        "hy": "սեզոն",
+        "lat": "sezon",
+        "de": "Saison",
+        "approx": true
+      },
+      {
+        "hy": "ադամանդ",
+        "lat": "adamand",
+        "de": "Diamant",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 15",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "լաբիրինթոս",
+        "lat": "labirintos",
+        "de": "Labyrinth",
+        "approx": true
+      },
+      {
+        "hy": "ցեմենտ",
+        "lat": "tsement",
+        "de": "Zement",
+        "approx": true
+      },
+      {
+        "hy": "ոտանավոր",
+        "lat": "votanavor",
+        "de": "Vers",
+        "approx": true
+      },
+      {
+        "hy": "երկնաքեր",
+        "lat": "yerknaqer",
+        "de": "Wolkenkratzer",
+        "approx": true
+      },
+      {
+        "hy": "արդյունաբերություն",
+        "lat": "ardyoonaberootyoon",
+        "de": "Industrie",
+        "approx": true
+      },
+      {
+        "hy": "վերնագիր",
+        "lat": "vernagir",
+        "de": "Überschrift",
+        "approx": true
+      },
+      {
+        "hy": "կաղամբ",
+        "lat": "kaghamb",
+        "de": "Kohl",
+        "approx": true
+      },
+      {
+        "hy": "մայրիկ",
+        "lat": "mayrik",
+        "de": "Mutti",
+        "approx": true
+      },
+      {
+        "hy": "ծուռ",
+        "lat": "tsoor",
+        "de": "krumm",
+        "approx": true
+      },
+      {
+        "hy": "սառնարան",
+        "lat": "sarnaran",
+        "de": "Kühlschrank",
+        "approx": true
+      },
+      {
+        "hy": "լուսին",
+        "lat": "loosin",
+        "de": "Mond",
+        "approx": true
+      },
+      {
+        "hy": "զեբր",
+        "lat": "zebr",
+        "de": "Zebra",
+        "approx": true
+      },
+      {
+        "hy": "ոչխար",
+        "lat": "vochkhar",
+        "de": "Schaf",
+        "approx": true
+      },
+      {
+        "hy": "եղջերու",
+        "lat": "yeghjeroo",
+        "de": "Hirsch",
+        "approx": true
+      },
+      {
+        "hy": "այբուբեն",
+        "lat": "aybooben",
+        "de": "Alphabet",
+        "approx": true
+      },
+      {
+        "hy": "երաշտ",
+        "lat": "yerasht",
+        "de": "Dürre",
+        "approx": true
+      },
+      {
+        "hy": "մուկ",
+        "lat": "mook",
+        "de": "Maus",
+        "approx": true
+      },
+      {
+        "hy": "երկրաշարժ",
+        "lat": "yerkrasharzh",
+        "de": "Erdbeben",
+        "approx": true
+      },
+      {
+        "hy": "բայ",
+        "lat": "bay",
+        "de": "Verb",
+        "approx": true
+      },
+      {
+        "hy": "հրաբուխ",
+        "lat": "hrabookh",
+        "de": "Vulkan",
+        "approx": true
+      },
+      {
+        "hy": "ելակ",
+        "lat": "yelak",
+        "de": "Erdbeere",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 16",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "բանան",
+        "lat": "banan",
+        "de": "Banane",
+        "approx": true
+      },
+      {
+        "hy": "ստամոքս",
+        "lat": "stamoqs",
+        "de": "Magen",
+        "approx": true
+      },
+      {
+        "hy": "մորուք",
+        "lat": "morooq",
+        "de": "Bart",
+        "approx": true
+      },
+      {
+        "hy": "սով",
+        "lat": "sov",
+        "de": "Hunger",
+        "approx": true
+      },
+      {
+        "hy": "ապուր",
+        "lat": "apoor",
+        "de": "Suppe",
+        "approx": true
+      },
+      {
+        "hy": "առնետ",
+        "lat": "arnet",
+        "de": "Ratte",
+        "approx": true
+      },
+      {
+        "hy": "միջատ",
+        "lat": "mijat",
+        "de": "Insekt",
+        "approx": true
+      },
+      {
+        "hy": "ջրվեժ",
+        "lat": "jrvezh",
+        "de": "Wasserfall",
+        "approx": true
+      },
+      {
+        "hy": "բենզին",
+        "lat": "benzin",
+        "de": "Benzin",
+        "approx": true
+      },
+      {
+        "hy": "խոտ",
+        "lat": "khot",
+        "de": "Gras",
+        "approx": true
+      },
+      {
+        "hy": "պորտուգալերեն",
+        "lat": "portoogaleren",
+        "de": "Portugiesisch",
+        "approx": true
+      },
+      {
+        "hy": "միրգ",
+        "lat": "mirg",
+        "de": "Obst",
+        "approx": true
+      },
+      {
+        "hy": "թոք",
+        "lat": "toq",
+        "de": "Lunge",
+        "approx": true
+      },
+      {
+        "hy": "մշուշ",
+        "lat": "mshoosh",
+        "de": "Dunst",
+        "approx": true
+      },
+      {
+        "hy": "ստեղնաշար",
+        "lat": "steghnashar",
+        "de": "Tastatur",
+        "approx": true
+      },
+      {
+        "hy": "չամիչ",
+        "lat": "chamich",
+        "de": "Rosine",
+        "approx": true
+      },
+      {
+        "hy": "կարտոֆիլ",
+        "lat": "kartofil",
+        "de": "Kartoffel",
+        "approx": true
+      },
+      {
+        "hy": "ծովափ",
+        "lat": "tsovap",
+        "de": "Strand",
+        "approx": true
+      },
+      {
+        "hy": "անկողին",
+        "lat": "ankoghin",
+        "de": "Bett",
+        "approx": true
+      },
+      {
+        "hy": "տերև",
+        "lat": "terev",
+        "de": "Blatt",
+        "approx": true
+      },
+      {
+        "hy": "փիղ",
+        "lat": "pigh",
+        "de": "Elefant",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 17",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "մառախուղ",
+        "lat": "marakhoogh",
+        "de": "Nebel",
+        "approx": true
+      },
+      {
+        "hy": "ոսկոր",
+        "lat": "voskor",
+        "de": "Knochen",
+        "approx": true
+      },
+      {
+        "hy": "քիթ",
+        "lat": "qit",
+        "de": "Nase",
+        "approx": true
+      },
+      {
+        "hy": "ամպ",
+        "lat": "amp",
+        "de": "Wolke",
+        "approx": true
+      },
+      {
+        "hy": "գետակ",
+        "lat": "getak",
+        "de": "Bach",
+        "approx": true
+      },
+      {
+        "hy": "համբույր",
+        "lat": "hambooyr",
+        "de": "Kuss",
+        "approx": true
+      },
+      {
+        "hy": "գլխուղեղ",
+        "lat": "glkhooghegh",
+        "de": "Gehirn",
+        "approx": true
+      },
+      {
+        "hy": "շախմատ",
+        "lat": "shakhmat",
+        "de": "Schach",
+        "approx": true
+      },
+      {
+        "hy": "ծաղկակաղամբ",
+        "lat": "tsaghkakaghamb",
+        "de": "Blumenkohl",
+        "approx": true
+      },
+      {
+        "hy": "ընձուղտ",
+        "lat": "endzooght",
+        "de": "Giraffe",
+        "approx": true
+      },
+      {
+        "hy": "լոլիկ",
+        "lat": "lolik",
+        "de": "Tomate",
+        "approx": true
+      },
+      {
+        "hy": "գոյական",
+        "lat": "goyakan",
+        "de": "Substantiv",
+        "approx": true
+      },
+      {
+        "hy": "ռեհան",
+        "lat": "rehan",
+        "de": "Basilikum",
+        "approx": true
+      },
+      {
+        "hy": "սխտոր",
+        "lat": "skhtor",
+        "de": "Knoblauch",
+        "approx": true
+      },
+      {
+        "hy": "գառ",
+        "lat": "gar",
+        "de": "Lamm",
+        "approx": true
+      },
+      {
+        "hy": "դասագիրք",
+        "lat": "dasagirq",
+        "de": "Lehrbuch",
+        "approx": true
+      },
+      {
+        "hy": "թեյնիկ",
+        "lat": "teynik",
+        "de": "Teekessel",
+        "approx": true
+      },
+      {
+        "hy": "էշ",
+        "lat": "esh",
+        "de": "Esel",
+        "approx": true
+      },
+      {
+        "hy": "բադրիջան",
+        "lat": "badrijan",
+        "de": "Aubergine",
+        "approx": true
+      },
+      {
+        "hy": "ծիածան",
+        "lat": "tsiatsan",
+        "de": "Regenbogen",
+        "approx": true
+      },
+      {
+        "hy": "նապաստակ",
+        "lat": "napastak",
+        "de": "Hase",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 18",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "պատառաքաղ",
+        "lat": "pataraqagh",
+        "de": "Gabel",
+        "approx": true
+      },
+      {
+        "hy": "արևածաղիկ",
+        "lat": "arevatsaghik",
+        "de": "Sonnenblume",
+        "approx": true
+      },
+      {
+        "hy": "լուսացույց",
+        "lat": "loosatsooyts",
+        "de": "Ampel",
+        "approx": true
+      },
+      {
+        "hy": "ոլոռ",
+        "lat": "volor",
+        "de": "Erbse",
+        "approx": true
+      },
+      {
+        "hy": "ակնոց",
+        "lat": "aknots",
+        "de": "Brille",
+        "approx": true
+      },
+      {
+        "hy": "շնաձուկ",
+        "lat": "shnadzook",
+        "de": "Hai",
+        "approx": true
+      },
+      {
+        "hy": "պիցցա",
+        "lat": "pitstsa",
+        "de": "Pizza",
+        "approx": true
+      },
+      {
+        "hy": "լիմոնադ",
+        "lat": "limonad",
+        "de": "Limonade",
+        "approx": true
+      },
+      {
+        "hy": "թուզ",
+        "lat": "tooz",
+        "de": "Feige",
+        "approx": true
+      },
+      {
+        "hy": "սպանախ",
+        "lat": "spanakh",
+        "de": "Spinat",
+        "approx": true
+      },
+      {
+        "hy": "մոծակ",
+        "lat": "motsak",
+        "de": "Stechmücke",
+        "approx": true
+      },
+      {
+        "hy": "ուրց",
+        "lat": "oorts",
+        "de": "Thymian",
+        "approx": true
+      },
+      {
+        "hy": "դերանուն",
+        "lat": "deranoon",
+        "de": "Pronomen",
+        "approx": true
+      },
+      {
+        "hy": "ձմերուկ",
+        "lat": "dzmerook",
+        "de": "Wassermelone",
+        "approx": true
+      },
+      {
+        "hy": "փռշտալ",
+        "lat": "prshtal",
+        "de": "niesen",
+        "approx": true
+      },
+      {
+        "hy": "զարթուցիչ",
+        "lat": "zartootsich",
+        "de": "Wecker",
+        "approx": true
+      },
+      {
+        "hy": "մաղադանոս",
+        "lat": "maghadanos",
+        "de": "Petersilie",
+        "approx": true
+      },
+      {
+        "hy": "պրաս",
+        "lat": "pras",
+        "de": "Lauch",
+        "approx": true
+      },
+      {
+        "hy": "խաչբառ",
+        "lat": "khachbar",
+        "de": "Kreuzworträtsel",
+        "approx": true
+      },
+      {
+        "hy": "ջերմաչափ",
+        "lat": "jermachap",
+        "de": "Thermometer",
+        "approx": true
+      },
+      {
+        "hy": "անանուխ",
+        "lat": "ananookh",
+        "de": "Pfefferminze",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 19",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "քնապարկ",
+        "lat": "qnapark",
+        "de": "Schlafsack",
+        "approx": true
+      },
+      {
+        "hy": "է",
+        "lat": "e",
+        "de": "ist",
+        "approx": true
+      },
+      {
+        "hy": "և",
+        "lat": "ev",
+        "de": "und",
+        "approx": true
+      },
+      {
+        "hy": "են",
+        "lat": "yen",
+        "de": "sind",
+        "approx": true
+      },
+      {
+        "hy": "էր",
+        "lat": "er",
+        "de": "war",
+        "approx": true
+      },
+      {
+        "hy": "որ",
+        "lat": "vor",
+        "de": "dass",
+        "approx": true
+      },
+      {
+        "hy": "իր",
+        "lat": "ir",
+        "de": "sein / ihr (eigen)",
+        "approx": true
+      },
+      {
+        "hy": "նաև",
+        "lat": "naev",
+        "de": "auch",
+        "approx": true
+      },
+      {
+        "hy": "համար",
+        "lat": "hamar",
+        "de": "für",
+        "approx": true
+      },
+      {
+        "hy": "հետ",
+        "lat": "het",
+        "de": "mit",
+        "approx": true
+      },
+      {
+        "hy": "էին",
+        "lat": "ein",
+        "de": "waren",
+        "approx": true
+      },
+      {
+        "hy": "մի",
+        "lat": "mi",
+        "de": "ein",
+        "approx": true
+      },
+      {
+        "hy": "այն",
+        "lat": "ayn",
+        "de": "jenes",
+        "approx": true
+      },
+      {
+        "hy": "այդ",
+        "lat": "ayd",
+        "de": "dieses (bei dir)",
+        "approx": true
+      },
+      {
+        "hy": "կարող",
+        "lat": "karogh",
+        "de": "fähig",
+        "approx": true
+      },
+      {
+        "hy": "նրա",
+        "lat": "nra",
+        "de": "sein / ihr",
+        "approx": true
+      },
+      {
+        "hy": "կամ",
+        "lat": "kam",
+        "de": "oder",
+        "approx": true
+      },
+      {
+        "hy": "որպես",
+        "lat": "vorpes",
+        "de": "als (in der Rolle)",
+        "approx": true
+      },
+      {
+        "hy": "իսկ",
+        "lat": "isk",
+        "de": "hingegen",
+        "approx": true
+      },
+      {
+        "hy": "ժամանակ",
+        "lat": "zhamanak",
+        "de": "Zeit",
+        "approx": true
+      },
+      {
+        "hy": "վրա",
+        "lat": "vra",
+        "de": "auf",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 20",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "առաջին",
+        "lat": "arajin",
+        "de": "erste",
+        "approx": true
+      },
+      {
+        "hy": "մեջ",
+        "lat": "mej",
+        "de": "in",
+        "approx": true
+      },
+      {
+        "hy": "որոնք",
+        "lat": "voronq",
+        "de": "welche (Plural)",
+        "approx": true
+      },
+      {
+        "hy": "այլ",
+        "lat": "ayl",
+        "de": "anderer",
+        "approx": true
+      },
+      {
+        "hy": "քանի",
+        "lat": "qani",
+        "de": "wie viele",
+        "approx": true
+      },
+      {
+        "hy": "երկու",
+        "lat": "yerkoo",
+        "de": "zwei",
+        "approx": true
+      },
+      {
+        "hy": "մոտ",
+        "lat": "mot",
+        "de": "nahe",
+        "approx": true
+      },
+      {
+        "hy": "էլ",
+        "lat": "el",
+        "de": "auch noch",
+        "approx": true
+      },
+      {
+        "hy": "մասին",
+        "lat": "masin",
+        "de": "über (Thema)",
+        "approx": true
+      },
+      {
+        "hy": "ինչպես",
+        "lat": "inchpes",
+        "de": "wie",
+        "approx": true
+      },
+      {
+        "hy": "նրան",
+        "lat": "nran",
+        "de": "ihm / ihr",
+        "approx": true
+      },
+      {
+        "hy": "կողմից",
+        "lat": "koghmits",
+        "de": "von (Urheber)",
+        "approx": true
+      },
+      {
+        "hy": "մինչև",
+        "lat": "minchev",
+        "de": "bis",
+        "approx": true
+      },
+      {
+        "hy": "այս",
+        "lat": "ays",
+        "de": "dieses (hier)",
+        "approx": true
+      },
+      {
+        "hy": "սակայն",
+        "lat": "sakayn",
+        "de": "jedoch",
+        "approx": true
+      },
+      {
+        "hy": "ունի",
+        "lat": "ooni",
+        "de": "hat",
+        "approx": true
+      },
+      {
+        "hy": "միայն",
+        "lat": "miayn",
+        "de": "nur",
+        "approx": true
+      },
+      {
+        "hy": "որտեղ",
+        "lat": "vortegh",
+        "de": "wo",
+        "approx": true
+      },
+      {
+        "hy": "մեկ",
+        "lat": "mek",
+        "de": "eins",
+        "approx": true
+      },
+      {
+        "hy": "երբ",
+        "lat": "yerb",
+        "de": "wann",
+        "approx": true
+      },
+      {
+        "hy": "ընթացքում",
+        "lat": "entatsqoom",
+        "de": "während",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 21",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "տարբեր",
+        "lat": "tarber",
+        "de": "verschieden",
+        "approx": true
+      },
+      {
+        "hy": "նոր",
+        "lat": "nor",
+        "de": "neu",
+        "approx": true
+      },
+      {
+        "hy": "նրանց",
+        "lat": "nrants",
+        "de": "ihnen",
+        "approx": true
+      },
+      {
+        "hy": "անգամ",
+        "lat": "angam",
+        "de": "Mal",
+        "approx": true
+      },
+      {
+        "hy": "հայտնի",
+        "lat": "haytni",
+        "de": "bekannt",
+        "approx": true
+      },
+      {
+        "hy": "թե",
+        "lat": "te",
+        "de": "ob",
+        "approx": true
+      },
+      {
+        "hy": "բոլոր",
+        "lat": "bolor",
+        "de": "alle",
+        "approx": true
+      },
+      {
+        "hy": "պետք",
+        "lat": "petq",
+        "de": "Bedarf",
+        "approx": true
+      },
+      {
+        "hy": "մարդ",
+        "lat": "mard",
+        "de": "Mensch",
+        "approx": true
+      },
+      {
+        "hy": "քան",
+        "lat": "qan",
+        "de": "als (Vergleich)",
+        "approx": true
+      },
+      {
+        "hy": "տարի",
+        "lat": "tari",
+        "de": "Jahr",
+        "approx": true
+      },
+      {
+        "hy": "հիմնական",
+        "lat": "himnakan",
+        "de": "grundlegend",
+        "approx": true
+      },
+      {
+        "hy": "պատճառով",
+        "lat": "patcharov",
+        "de": "wegen",
+        "approx": true
+      },
+      {
+        "hy": "գլխավոր",
+        "lat": "glkhavor",
+        "de": "hauptsächlich",
+        "approx": true
+      },
+      {
+        "hy": "երեք",
+        "lat": "yereq",
+        "de": "drei",
+        "approx": true
+      },
+      {
+        "hy": "դեմ",
+        "lat": "dem",
+        "de": "gegen",
+        "approx": true
+      },
+      {
+        "hy": "հաճախ",
+        "lat": "hachakh",
+        "de": "oft",
+        "approx": true
+      },
+      {
+        "hy": "ով",
+        "lat": "ov",
+        "de": "wer",
+        "approx": true
+      },
+      {
+        "hy": "դուրս",
+        "lat": "doors",
+        "de": "draußen",
+        "approx": true
+      },
+      {
+        "hy": "շարք",
+        "lat": "sharq",
+        "de": "Reihe",
+        "approx": true
+      },
+      {
+        "hy": "երկրորդ",
+        "lat": "yerkrord",
+        "de": "zweite",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 22",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "բազմաթիվ",
+        "lat": "bazmativ",
+        "de": "zahlreich",
+        "approx": true
+      },
+      {
+        "hy": "ունեն",
+        "lat": "oonen",
+        "de": "haben (sie)",
+        "approx": true
+      },
+      {
+        "hy": "բարձր",
+        "lat": "bardzr",
+        "de": "hoch",
+        "approx": true
+      },
+      {
+        "hy": "որոշ",
+        "lat": "vorosh",
+        "de": "gewiss",
+        "approx": true
+      },
+      {
+        "hy": "դեպի",
+        "lat": "depi",
+        "de": "in Richtung",
+        "approx": true
+      },
+      {
+        "hy": "մեկը",
+        "lat": "meke",
+        "de": "einer",
+        "approx": true
+      },
+      {
+        "hy": "հիմնականում",
+        "lat": "himnakanoom",
+        "de": "hauptsächlich",
+        "approx": true
+      },
+      {
+        "hy": "միջև",
+        "lat": "mijev",
+        "de": "zwischen",
+        "approx": true
+      },
+      {
+        "hy": "կապված",
+        "lat": "kapvats",
+        "de": "verbunden",
+        "approx": true
+      },
+      {
+        "hy": "վերջին",
+        "lat": "verjin",
+        "de": "letzte",
+        "approx": true
+      },
+      {
+        "hy": "որպեսզի",
+        "lat": "vorpeszi",
+        "de": "damit",
+        "approx": true
+      },
+      {
+        "hy": "դա",
+        "lat": "da",
+        "de": "das",
+        "approx": true
+      },
+      {
+        "hy": "սկսել",
+        "lat": "sksel",
+        "de": "anfangen",
+        "approx": true
+      },
+      {
+        "hy": "ազգային",
+        "lat": "azgayin",
+        "de": "national",
+        "approx": true
+      },
+      {
+        "hy": "ամբողջ",
+        "lat": "amboghj",
+        "de": "ganz",
+        "approx": true
+      },
+      {
+        "hy": "անց",
+        "lat": "ants",
+        "de": "nach (Zeit)",
+        "approx": true
+      },
+      {
+        "hy": "ընդհանուր",
+        "lat": "endhanoor",
+        "de": "allgemein",
+        "approx": true
+      },
+      {
+        "hy": "նույնպես",
+        "lat": "nooynpes",
+        "de": "ebenfalls",
+        "approx": true
+      },
+      {
+        "hy": "արդեն",
+        "lat": "arden",
+        "de": "schon",
+        "approx": true
+      },
+      {
+        "hy": "առաջ",
+        "lat": "araj",
+        "de": "vor",
+        "approx": true
+      },
+      {
+        "hy": "նույն",
+        "lat": "nooyn",
+        "de": "gleich",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 23",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "հանդես",
+        "lat": "handes",
+        "de": "Festveranstaltung",
+        "approx": true
+      },
+      {
+        "hy": "ըստ",
+        "lat": "est",
+        "de": "gemäß",
+        "approx": true
+      },
+      {
+        "hy": "թույլ",
+        "lat": "tooyl",
+        "de": "schwach",
+        "approx": true
+      },
+      {
+        "hy": "հատուկ",
+        "lat": "hatook",
+        "de": "besonders",
+        "approx": true
+      },
+      {
+        "hy": "քաղաքական",
+        "lat": "qaghaqakan",
+        "de": "politisch",
+        "approx": true
+      },
+      {
+        "hy": "ծնվել",
+        "lat": "tsnvel",
+        "de": "geboren werden",
+        "approx": true
+      },
+      {
+        "hy": "նման",
+        "lat": "nman",
+        "de": "ähnlich",
+        "approx": true
+      },
+      {
+        "hy": "ամեն",
+        "lat": "amen",
+        "de": "jeder",
+        "approx": true
+      },
+      {
+        "hy": "ապա",
+        "lat": "apa",
+        "de": "dann",
+        "approx": true
+      },
+      {
+        "hy": "առանց",
+        "lat": "arants",
+        "de": "ohne",
+        "approx": true
+      },
+      {
+        "hy": "հանդիպում",
+        "lat": "handipoom",
+        "de": "Treffen",
+        "approx": true
+      },
+      {
+        "hy": "պետական",
+        "lat": "petakan",
+        "de": "staatlich",
+        "approx": true
+      },
+      {
+        "hy": "ցույց",
+        "lat": "tsooyts",
+        "de": "Demonstration",
+        "approx": true
+      },
+      {
+        "hy": "կարևոր",
+        "lat": "karevor",
+        "de": "wichtig",
+        "approx": true
+      },
+      {
+        "hy": "ինչ",
+        "lat": "inch",
+        "de": "was",
+        "approx": true
+      },
+      {
+        "hy": "չէ",
+        "lat": "che",
+        "de": "ist nicht",
+        "approx": true
+      },
+      {
+        "hy": "լավագույն",
+        "lat": "lavagooyn",
+        "de": "beste",
+        "approx": true
+      },
+      {
+        "hy": "ևս",
+        "lat": "evs",
+        "de": "ebenfalls",
+        "approx": true
+      },
+      {
+        "hy": "միջազգային",
+        "lat": "mijazgayin",
+        "de": "international",
+        "approx": true
+      },
+      {
+        "hy": "երկար",
+        "lat": "yerkar",
+        "de": "lang",
+        "approx": true
+      },
+      {
+        "hy": "դրանք",
+        "lat": "dranq",
+        "de": "jene (Dinge bei dir)",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 24",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "առավել",
+        "lat": "aravel",
+        "de": "mehr",
+        "approx": true
+      },
+      {
+        "hy": "եթե",
+        "lat": "yete",
+        "de": "wenn",
+        "approx": true
+      },
+      {
+        "hy": "այնպես",
+        "lat": "aynpes",
+        "de": "so",
+        "approx": true
+      },
+      {
+        "hy": "կատարել",
+        "lat": "katarel",
+        "de": "ausführen",
+        "approx": true
+      },
+      {
+        "hy": "հին",
+        "lat": "hin",
+        "de": "alt",
+        "approx": true
+      },
+      {
+        "hy": "մասնակցել",
+        "lat": "masnaktsel",
+        "de": "teilnehmen",
+        "approx": true
+      },
+      {
+        "hy": "ուներ",
+        "lat": "ooner",
+        "de": "hatte",
+        "approx": true
+      },
+      {
+        "hy": "շնորհիվ",
+        "lat": "shnorhiv",
+        "de": "dank",
+        "approx": true
+      },
+      {
+        "hy": "լինել",
+        "lat": "linel",
+        "de": "sein (Verb)",
+        "approx": true
+      },
+      {
+        "hy": "ուշ",
+        "lat": "oosh",
+        "de": "spät",
+        "approx": true
+      },
+      {
+        "hy": "չորս",
+        "lat": "chors",
+        "de": "vier",
+        "approx": true
+      },
+      {
+        "hy": "մյուս",
+        "lat": "myoos",
+        "de": "der andere",
+        "approx": true
+      },
+      {
+        "hy": "կան",
+        "lat": "kan",
+        "de": "es gibt (Plural)",
+        "approx": true
+      },
+      {
+        "hy": "շուրջ",
+        "lat": "shoorj",
+        "de": "um … herum",
+        "approx": true
+      },
+      {
+        "hy": "տակ",
+        "lat": "tak",
+        "de": "unter",
+        "approx": true
+      },
+      {
+        "hy": "հնարավոր",
+        "lat": "hnaravor",
+        "de": "möglich",
+        "approx": true
+      },
+      {
+        "hy": "հետևյալ",
+        "lat": "hetevyal",
+        "de": "folgend",
+        "approx": true
+      },
+      {
+        "hy": "հայկական",
+        "lat": "haykakan",
+        "de": "armenisch (Herkunft)",
+        "approx": true
+      },
+      {
+        "hy": "միլիոն",
+        "lat": "milion",
+        "de": "Million",
+        "approx": true
+      },
+      {
+        "hy": "միջին",
+        "lat": "mijin",
+        "de": "mittel",
+        "approx": true
+      },
+      {
+        "hy": "ռազմական",
+        "lat": "razmakan",
+        "de": "militärisch",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 25",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "խոշոր",
+        "lat": "khoshor",
+        "de": "großformatig",
+        "approx": true
+      },
+      {
+        "hy": "նկատմամբ",
+        "lat": "nkatmamb",
+        "de": "gegenüber",
+        "approx": true
+      },
+      {
+        "hy": "նույնիսկ",
+        "lat": "nooynisk",
+        "de": "sogar",
+        "approx": true
+      },
+      {
+        "hy": "կա",
+        "lat": "ka",
+        "de": "es gibt (Singular)",
+        "approx": true
+      },
+      {
+        "hy": "հատկապես",
+        "lat": "hatkapes",
+        "de": "insbesondere",
+        "approx": true
+      },
+      {
+        "hy": "ստեղծել",
+        "lat": "steghtsel",
+        "de": "erschaffen",
+        "approx": true
+      },
+      {
+        "hy": "գրեթե",
+        "lat": "grete",
+        "de": "fast",
+        "approx": true
+      },
+      {
+        "hy": "բաց",
+        "lat": "bats",
+        "de": "offen",
+        "approx": true
+      },
+      {
+        "hy": "ովքեր",
+        "lat": "vovqer",
+        "de": "wer (Plural)",
+        "approx": true
+      },
+      {
+        "hy": "ժամանակակից",
+        "lat": "zhamanakakits",
+        "de": "modern",
+        "approx": true
+      },
+      {
+        "hy": "օր",
+        "lat": "or",
+        "de": "Tag",
+        "approx": true
+      },
+      {
+        "hy": "գոյություն",
+        "lat": "goyootyoon",
+        "de": "Existenz",
+        "approx": true
+      },
+      {
+        "hy": "անհրաժեշտ",
+        "lat": "anhrazhesht",
+        "de": "notwendig",
+        "approx": true
+      },
+      {
+        "hy": "երաժշտական",
+        "lat": "yerazhshtakan",
+        "de": "musikalisch",
+        "approx": true
+      },
+      {
+        "hy": "օրինակ",
+        "lat": "orinak",
+        "de": "Beispiel",
+        "approx": true
+      },
+      {
+        "hy": "որոշակի",
+        "lat": "voroshaki",
+        "de": "bestimmt",
+        "approx": true
+      },
+      {
+        "hy": "սովորաբար",
+        "lat": "sovorabar",
+        "de": "gewöhnlich",
+        "approx": true
+      },
+      {
+        "hy": "գիտական",
+        "lat": "gitakan",
+        "de": "wissenschaftlich",
+        "approx": true
+      },
+      {
+        "hy": "սեփական",
+        "lat": "sepakan",
+        "de": "eigen",
+        "approx": true
+      },
+      {
+        "hy": "որևէ",
+        "lat": "voreve",
+        "de": "irgendein",
+        "approx": true
+      },
+      {
+        "hy": "նախկին",
+        "lat": "nakhkin",
+        "de": "ehemalig",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 26",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "էջ",
+        "lat": "ej",
+        "de": "Seite",
+        "approx": true
+      },
+      {
+        "hy": "վաղ",
+        "lat": "vagh",
+        "de": "früh",
+        "approx": true
+      },
+      {
+        "hy": "ներքին",
+        "lat": "nerqin",
+        "de": "innerlich",
+        "approx": true
+      },
+      {
+        "hy": "առանձին",
+        "lat": "arandzin",
+        "de": "getrennt",
+        "approx": true
+      },
+      {
+        "hy": "հազար",
+        "lat": "hazar",
+        "de": "tausend",
+        "approx": true
+      },
+      {
+        "hy": "արտաքին",
+        "lat": "artaqin",
+        "de": "äußerlich",
+        "approx": true
+      },
+      {
+        "hy": "դեռ",
+        "lat": "der",
+        "de": "noch",
+        "approx": true
+      },
+      {
+        "hy": "եմ",
+        "lat": "yem",
+        "de": "bin",
+        "approx": true
+      },
+      {
+        "hy": "մետր",
+        "lat": "metr",
+        "de": "Meter",
+        "approx": true
+      },
+      {
+        "hy": "բերել",
+        "lat": "berel",
+        "de": "bringen",
+        "approx": true
+      },
+      {
+        "hy": "տնտեսական",
+        "lat": "tntesakan",
+        "de": "wirtschaftlich",
+        "approx": true
+      },
+      {
+        "hy": "որոշում",
+        "lat": "voroshoom",
+        "de": "Entscheidung",
+        "approx": true
+      },
+      {
+        "hy": "ում",
+        "lat": "oom",
+        "de": "wem",
+        "approx": true
+      },
+      {
+        "hy": "պատմական",
+        "lat": "patmakan",
+        "de": "historisch",
+        "approx": true
+      },
+      {
+        "hy": "անդամ",
+        "lat": "andam",
+        "de": "Mitglied",
+        "approx": true
+      },
+      {
+        "hy": "յուրաքանչյուր",
+        "lat": "yooraqanchyoor",
+        "de": "jeder einzelne",
+        "approx": true
+      },
+      {
+        "hy": "օգտագործում",
+        "lat": "ogtagortsoom",
+        "de": "Verwendung",
+        "approx": true
+      },
+      {
+        "hy": "երիտասարդ",
+        "lat": "yeritasard",
+        "de": "jung",
+        "approx": true
+      },
+      {
+        "hy": "սոցիալական",
+        "lat": "sotsialakan",
+        "de": "sozial",
+        "approx": true
+      },
+      {
+        "hy": "ողջ",
+        "lat": "voghj",
+        "de": "ganz",
+        "approx": true
+      },
+      {
+        "hy": "համաշխարհային",
+        "lat": "hamashkharhayin",
+        "de": "weltweit",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 27",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "կառուցվել",
+        "lat": "karootsvel",
+        "de": "gebaut werden",
+        "approx": true
+      },
+      {
+        "hy": "ազատ",
+        "lat": "azat",
+        "de": "frei",
+        "approx": true
+      },
+      {
+        "hy": "հնարավորություն",
+        "lat": "hnaravorootyoon",
+        "de": "Möglichkeit",
+        "approx": true
+      },
+      {
+        "hy": "հասարակական",
+        "lat": "hasarakakan",
+        "de": "öffentlich",
+        "approx": true
+      },
+      {
+        "hy": "օգտագործել",
+        "lat": "ogtagortsel",
+        "de": "benutzen",
+        "approx": true
+      },
+      {
+        "hy": "երրորդ",
+        "lat": "yerrord",
+        "de": "dritte",
+        "approx": true
+      },
+      {
+        "hy": "վերաբերյալ",
+        "lat": "veraberyal",
+        "de": "bezüglich",
+        "approx": true
+      },
+      {
+        "hy": "չնայած",
+        "lat": "chnayats",
+        "de": "obwohl",
+        "approx": true
+      },
+      {
+        "hy": "այնտեղ",
+        "lat": "ayntegh",
+        "de": "dort",
+        "approx": true
+      },
+      {
+        "hy": "արագ",
+        "lat": "arag",
+        "de": "schnell",
+        "approx": true
+      },
+      {
+        "hy": "այնպիսի",
+        "lat": "aynpisi",
+        "de": "solch",
+        "approx": true
+      },
+      {
+        "hy": "այնքան",
+        "lat": "aynqan",
+        "de": "so viel",
+        "approx": true
+      },
+      {
+        "hy": "իրական",
+        "lat": "irakan",
+        "de": "wirklich",
+        "approx": true
+      },
+      {
+        "hy": "հինգ",
+        "lat": "hing",
+        "de": "fünf",
+        "approx": true
+      },
+      {
+        "hy": "գնում",
+        "lat": "gnoom",
+        "de": "Einkauf",
+        "approx": true
+      },
+      {
+        "hy": "այստեղ",
+        "lat": "aystegh",
+        "de": "hier",
+        "approx": true
+      },
+      {
+        "hy": "բացի",
+        "lat": "batsi",
+        "de": "außer",
+        "approx": true
+      },
+      {
+        "hy": "մինչ",
+        "lat": "minch",
+        "de": "bis",
+        "approx": true
+      },
+      {
+        "hy": "դեր",
+        "lat": "der",
+        "de": "Rolle",
+        "approx": true
+      },
+      {
+        "hy": "խիստ",
+        "lat": "khist",
+        "de": "streng",
+        "approx": true
+      },
+      {
+        "hy": "լայն",
+        "lat": "layn",
+        "de": "breit",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 28",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "համաձայն",
+        "lat": "hamadzayn",
+        "de": "einverstanden",
+        "approx": true
+      },
+      {
+        "hy": "միակ",
+        "lat": "miak",
+        "de": "einzig",
+        "approx": true
+      },
+      {
+        "hy": "ամերիկյան",
+        "lat": "amerikyan",
+        "de": "amerikanisch",
+        "approx": true
+      },
+      {
+        "hy": "պաշտոնական",
+        "lat": "pashtonakan",
+        "de": "offiziell",
+        "approx": true
+      },
+      {
+        "hy": "ծանր",
+        "lat": "tsanr",
+        "de": "schwer",
+        "approx": true
+      },
+      {
+        "hy": "անվանում",
+        "lat": "anvanoom",
+        "de": "Bezeichnung",
+        "approx": true
+      },
+      {
+        "hy": "դե",
+        "lat": "de",
+        "de": "nun",
+        "approx": true
+      },
+      {
+        "hy": "բնորոշ",
+        "lat": "bnorosh",
+        "de": "typisch",
+        "approx": true
+      },
+      {
+        "hy": "զբաղվել",
+        "lat": "zbaghvel",
+        "de": "sich beschäftigen",
+        "approx": true
+      },
+      {
+        "hy": "ընդամենը",
+        "lat": "endamene",
+        "de": "insgesamt",
+        "approx": true
+      },
+      {
+        "hy": "ասել",
+        "lat": "asel",
+        "de": "sagen",
+        "approx": true
+      },
+      {
+        "hy": "ցածր",
+        "lat": "tsatsr",
+        "de": "niedrig",
+        "approx": true
+      },
+      {
+        "hy": "ձախ",
+        "lat": "dzakh",
+        "de": "links",
+        "approx": true
+      },
+      {
+        "hy": "հարուստ",
+        "lat": "haroost",
+        "de": "reich",
+        "approx": true
+      },
+      {
+        "hy": "նշել",
+        "lat": "nshel",
+        "de": "erwähnen",
+        "approx": true
+      },
+      {
+        "hy": "կենտրոնական",
+        "lat": "kentronakan",
+        "de": "zentral",
+        "approx": true
+      },
+      {
+        "hy": "լույս",
+        "lat": "looys",
+        "de": "Licht",
+        "approx": true
+      },
+      {
+        "hy": "տարածված",
+        "lat": "taratsvats",
+        "de": "verbreitet",
+        "approx": true
+      },
+      {
+        "hy": "պարզ",
+        "lat": "parz",
+        "de": "einfach",
+        "approx": true
+      },
+      {
+        "hy": "առկա",
+        "lat": "arka",
+        "de": "vorhanden",
+        "approx": true
+      },
+      {
+        "hy": "ապրել",
+        "lat": "aprel",
+        "de": "leben",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 29",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "մեր",
+        "lat": "mer",
+        "de": "unser",
+        "approx": true
+      },
+      {
+        "hy": "դեռևս",
+        "lat": "derevs",
+        "de": "noch immer",
+        "approx": true
+      },
+      {
+        "hy": "կարճ",
+        "lat": "karch",
+        "de": "kurz",
+        "approx": true
+      },
+      {
+        "hy": "մշակութային",
+        "lat": "mshakootayin",
+        "de": "kulturell",
+        "approx": true
+      },
+      {
+        "hy": "գեղարվեստական",
+        "lat": "gegharvestakan",
+        "de": "künstlerisch",
+        "approx": true
+      },
+      {
+        "hy": "գրական",
+        "lat": "grakan",
+        "de": "literarisch",
+        "approx": true
+      },
+      {
+        "hy": "կրկին",
+        "lat": "krkin",
+        "de": "wieder",
+        "approx": true
+      },
+      {
+        "hy": "օգտագործվել",
+        "lat": "ogtagortsvel",
+        "de": "benutzt werden",
+        "approx": true
+      },
+      {
+        "hy": "ժողովրդական",
+        "lat": "zhoghovrdakan",
+        "de": "volkstümlich",
+        "approx": true
+      },
+      {
+        "hy": "հաջորդ",
+        "lat": "hajord",
+        "de": "nächste",
+        "approx": true
+      },
+      {
+        "hy": "ռուսական",
+        "lat": "roosakan",
+        "de": "russisch (Herkunft)",
+        "approx": true
+      },
+      {
+        "hy": "ինքը",
+        "lat": "inqe",
+        "de": "selbst",
+        "approx": true
+      },
+      {
+        "hy": "ենք",
+        "lat": "yenq",
+        "de": "sind (wir)",
+        "approx": true
+      },
+      {
+        "hy": "միշտ",
+        "lat": "misht",
+        "de": "immer",
+        "approx": true
+      },
+      {
+        "hy": "տուն",
+        "lat": "toon",
+        "de": "Haus",
+        "approx": true
+      },
+      {
+        "hy": "բնական",
+        "lat": "bnakan",
+        "de": "natürlich",
+        "approx": true
+      },
+      {
+        "hy": "ավագ",
+        "lat": "avag",
+        "de": "älter",
+        "approx": true
+      },
+      {
+        "hy": "քաղաքային",
+        "lat": "qaghaqayin",
+        "de": "städtisch",
+        "approx": true
+      },
+      {
+        "hy": "տեղ",
+        "lat": "tegh",
+        "de": "Ort",
+        "approx": true
+      },
+      {
+        "hy": "անմիջապես",
+        "lat": "anmijapes",
+        "de": "sofort",
+        "approx": true
+      },
+      {
+        "hy": "հետագա",
+        "lat": "hetaga",
+        "de": "später (Adjektiv)",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 30",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "ցանկացած",
+        "lat": "tsankatsats",
+        "de": "beliebig",
+        "approx": true
+      },
+      {
+        "hy": "ակտիվ",
+        "lat": "aktiv",
+        "de": "aktiv",
+        "approx": true
+      },
+      {
+        "hy": "արևմտյան",
+        "lat": "arevmtyan",
+        "de": "westlich",
+        "approx": true
+      },
+      {
+        "hy": "աջ",
+        "lat": "aj",
+        "de": "rechts",
+        "approx": true
+      },
+      {
+        "hy": "կրոնական",
+        "lat": "kronakan",
+        "de": "religiös",
+        "approx": true
+      },
+      {
+        "hy": "դրական",
+        "lat": "drakan",
+        "de": "positiv",
+        "approx": true
+      },
+      {
+        "hy": "ազդեցություն",
+        "lat": "azdetsootyoon",
+        "de": "Einfluss",
+        "approx": true
+      },
+      {
+        "hy": "հեղինակ",
+        "lat": "heghinak",
+        "de": "Autor",
+        "approx": true
+      },
+      {
+        "hy": "այժմ",
+        "lat": "ayzhm",
+        "de": "jetzt",
+        "approx": true
+      },
+      {
+        "hy": "փոքրիկ",
+        "lat": "poqrik",
+        "de": "winzig",
+        "approx": true
+      },
+      {
+        "hy": "սկսվել",
+        "lat": "sksvel",
+        "de": "beginnen (von selbst)",
+        "approx": true
+      },
+      {
+        "hy": "ունենալ",
+        "lat": "oonenal",
+        "de": "haben",
+        "approx": true
+      },
+      {
+        "hy": "կազմել",
+        "lat": "kazmel",
+        "de": "bilden",
+        "approx": true
+      },
+      {
+        "hy": "վարչական",
+        "lat": "varchakan",
+        "de": "administrativ",
+        "approx": true
+      },
+      {
+        "hy": "վեր",
+        "lat": "ver",
+        "de": "nach oben",
+        "approx": true
+      },
+      {
+        "hy": "սովորական",
+        "lat": "sovorakan",
+        "de": "gewöhnlich",
+        "approx": true
+      },
+      {
+        "hy": "եվրոպական",
+        "lat": "yevropakan",
+        "de": "europäisch",
+        "approx": true
+      },
+      {
+        "hy": "կերպ",
+        "lat": "kerp",
+        "de": "Art und Weise",
+        "approx": true
+      },
+      {
+        "hy": "այնուհետև",
+        "lat": "aynoohetev",
+        "de": "anschließend",
+        "approx": true
+      },
+      {
+        "hy": "արևելյան",
+        "lat": "arevelyan",
+        "de": "östlich",
+        "approx": true
+      },
+      {
+        "hy": "բարդ",
+        "lat": "bard",
+        "de": "kompliziert",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 31",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "տվյալ",
+        "lat": "tvyal",
+        "de": "gegeben",
+        "approx": true
+      },
+      {
+        "hy": "այսպես",
+        "lat": "ayspes",
+        "de": "auf diese Weise",
+        "approx": true
+      },
+      {
+        "hy": "ճիշտ",
+        "lat": "chisht",
+        "de": "richtig",
+        "approx": true
+      },
+      {
+        "hy": "անկախ",
+        "lat": "ankakh",
+        "de": "unabhängig",
+        "approx": true
+      },
+      {
+        "hy": "հյուսիսային",
+        "lat": "hyoosisayin",
+        "de": "nördlich",
+        "approx": true
+      },
+      {
+        "hy": "բարձրագույն",
+        "lat": "bardzragooyn",
+        "de": "höchste",
+        "approx": true
+      },
+      {
+        "hy": "տալ",
+        "lat": "tal",
+        "de": "geben",
+        "approx": true
+      },
+      {
+        "hy": "դասական",
+        "lat": "dasakan",
+        "de": "klassisch",
+        "approx": true
+      },
+      {
+        "hy": "հաղթել",
+        "lat": "haghtel",
+        "de": "gewinnen",
+        "approx": true
+      },
+      {
+        "hy": "մոտավորապես",
+        "lat": "motavorapes",
+        "de": "ungefähr",
+        "approx": true
+      },
+      {
+        "hy": "համապատասխան",
+        "lat": "hamapataskhan",
+        "de": "passend",
+        "approx": true
+      },
+      {
+        "hy": "կին",
+        "lat": "kin",
+        "de": "Frau",
+        "approx": true
+      },
+      {
+        "hy": "հանդեպ",
+        "lat": "handep",
+        "de": "gegenüber",
+        "approx": true
+      },
+      {
+        "hy": "ամիս",
+        "lat": "amis",
+        "de": "Monat",
+        "approx": true
+      },
+      {
+        "hy": "հարավային",
+        "lat": "haravayin",
+        "de": "südlich",
+        "approx": true
+      },
+      {
+        "hy": "նորից",
+        "lat": "norits",
+        "de": "erneut",
+        "approx": true
+      },
+      {
+        "hy": "վեց",
+        "lat": "vets",
+        "de": "sechs",
+        "approx": true
+      },
+      {
+        "hy": "միմյանց",
+        "lat": "mimyants",
+        "de": "einander",
+        "approx": true
+      },
+      {
+        "hy": "ավարտել",
+        "lat": "avartel",
+        "de": "beenden",
+        "approx": true
+      },
+      {
+        "hy": "ավանդական",
+        "lat": "avandakan",
+        "de": "traditionell",
+        "approx": true
+      },
+      {
+        "hy": "շուտով",
+        "lat": "shootov",
+        "de": "bald",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 32",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "անձնական",
+        "lat": "andznakan",
+        "de": "persönlich",
+        "approx": true
+      },
+      {
+        "hy": "շարունակել",
+        "lat": "sharoonakel",
+        "de": "fortsetzen",
+        "approx": true
+      },
+      {
+        "hy": "բառարան",
+        "lat": "bararan",
+        "de": "Wörterbuch",
+        "approx": true
+      },
+      {
+        "hy": "կենդանի",
+        "lat": "kendani",
+        "de": "lebendig",
+        "approx": true
+      },
+      {
+        "hy": "բժշկական",
+        "lat": "bzhshkakan",
+        "de": "medizinisch",
+        "approx": true
+      },
+      {
+        "hy": "մասնավոր",
+        "lat": "masnavor",
+        "de": "privat",
+        "approx": true
+      },
+      {
+        "hy": "տարբերություն",
+        "lat": "tarberootyoon",
+        "de": "Unterschied",
+        "approx": true
+      },
+      {
+        "hy": "ֆրանսիական",
+        "lat": "fransiakan",
+        "de": "französisch (Herkunft)",
+        "approx": true
+      },
+      {
+        "hy": "փոխարեն",
+        "lat": "pokharen",
+        "de": "anstelle von",
+        "approx": true
+      },
+      {
+        "hy": "երբեք",
+        "lat": "yerbeq",
+        "de": "niemals",
+        "approx": true
+      },
+      {
+        "hy": "նախագահ",
+        "lat": "nakhagah",
+        "de": "Präsident",
+        "approx": true
+      },
+      {
+        "hy": "ֆիզիկական",
+        "lat": "fizikakan",
+        "de": "physisch",
+        "approx": true
+      },
+      {
+        "hy": "սեռական",
+        "lat": "serakan",
+        "de": "sexuell",
+        "approx": true
+      },
+      {
+        "hy": "վերին",
+        "lat": "verin",
+        "de": "obere",
+        "approx": true
+      },
+      {
+        "hy": "ամենամեծ",
+        "lat": "amenamets",
+        "de": "größte",
+        "approx": true
+      },
+      {
+        "hy": "գերմանական",
+        "lat": "germanakan",
+        "de": "deutsch (Herkunft)",
+        "approx": true
+      },
+      {
+        "hy": "բան",
+        "lat": "ban",
+        "de": "Ding",
+        "approx": true
+      },
+      {
+        "hy": "մարդկային",
+        "lat": "mardkayin",
+        "de": "menschlich",
+        "approx": true
+      },
+      {
+        "hy": "ընդունել",
+        "lat": "endoonel",
+        "de": "annehmen",
+        "approx": true
+      },
+      {
+        "hy": "հայտարարել",
+        "lat": "haytararel",
+        "de": "erklären (öffentlich)",
+        "approx": true
+      },
+      {
+        "hy": "մասամբ",
+        "lat": "masamb",
+        "de": "teilweise",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 33",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "միաժամանակ",
+        "lat": "miazhamanak",
+        "de": "gleichzeitig",
+        "approx": true
+      },
+      {
+        "hy": "սկսած",
+        "lat": "sksats",
+        "de": "ab (zeitlich)",
+        "approx": true
+      },
+      {
+        "hy": "ճանաչում",
+        "lat": "chanachoom",
+        "de": "Anerkennung",
+        "approx": true
+      },
+      {
+        "hy": "այդպես",
+        "lat": "aydpes",
+        "de": "auf jene Weise",
+        "approx": true
+      },
+      {
+        "hy": "հավասար",
+        "lat": "havasar",
+        "de": "gleichwertig",
+        "approx": true
+      },
+      {
+        "hy": "ֆինանսական",
+        "lat": "finansakan",
+        "de": "finanziell",
+        "approx": true
+      },
+      {
+        "hy": "հանդիպել",
+        "lat": "handipel",
+        "de": "treffen",
+        "approx": true
+      },
+      {
+        "hy": "գտնել",
+        "lat": "gtnel",
+        "de": "finden",
+        "approx": true
+      },
+      {
+        "hy": "դպրոց",
+        "lat": "dprots",
+        "de": "Schule",
+        "approx": true
+      },
+      {
+        "hy": "անվանել",
+        "lat": "anvanel",
+        "de": "nennen",
+        "approx": true
+      },
+      {
+        "hy": "լուրջ",
+        "lat": "loorj",
+        "de": "ernst",
+        "approx": true
+      },
+      {
+        "hy": "հազվադեպ",
+        "lat": "hazvadep",
+        "de": "selten",
+        "approx": true
+      },
+      {
+        "hy": "մասնավորապես",
+        "lat": "masnavorapes",
+        "de": "insbesondere",
+        "approx": true
+      },
+      {
+        "hy": "մշտական",
+        "lat": "mshtakan",
+        "de": "ständig",
+        "approx": true
+      },
+      {
+        "hy": "գաղտնի",
+        "lat": "gaghtni",
+        "de": "geheim",
+        "approx": true
+      },
+      {
+        "hy": "որոշել",
+        "lat": "voroshel",
+        "de": "entscheiden",
+        "approx": true
+      },
+      {
+        "hy": "չափազանց",
+        "lat": "chapazants",
+        "de": "übermäßig",
+        "approx": true
+      },
+      {
+        "hy": "արդյունավետ",
+        "lat": "ardyoonavet",
+        "de": "wirksam",
+        "approx": true
+      },
+      {
+        "hy": "այդպիսի",
+        "lat": "aydpisi",
+        "de": "derartig",
+        "approx": true
+      },
+      {
+        "hy": "հավանաբար",
+        "lat": "havanabar",
+        "de": "wahrscheinlich",
+        "approx": true
+      },
+      {
+        "hy": "ամբողջությամբ",
+        "lat": "amboghjootyamb",
+        "de": "vollständig",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 34",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "ունեին",
+        "lat": "oonein",
+        "de": "hatten",
+        "approx": true
+      },
+      {
+        "hy": "իրար",
+        "lat": "irar",
+        "de": "einander",
+        "approx": true
+      },
+      {
+        "hy": "տանը",
+        "lat": "tane",
+        "de": "zu Hause",
+        "approx": true
+      },
+      {
+        "hy": "հզոր",
+        "lat": "hzor",
+        "de": "mächtig",
+        "approx": true
+      },
+      {
+        "hy": "ընդունվել",
+        "lat": "endoonvel",
+        "de": "angenommen werden",
+        "approx": true
+      },
+      {
+        "hy": "համատեղ",
+        "lat": "hamategh",
+        "de": "gemeinsam",
+        "approx": true
+      },
+      {
+        "hy": "քաղաք",
+        "lat": "qaghaq",
+        "de": "Stadt",
+        "approx": true
+      },
+      {
+        "hy": "անհայտ",
+        "lat": "anhayt",
+        "de": "unbekannt",
+        "approx": true
+      },
+      {
+        "hy": "գործել",
+        "lat": "gortsel",
+        "de": "handeln",
+        "approx": true
+      },
+      {
+        "hy": "իրավունք",
+        "lat": "iravoonq",
+        "de": "Recht",
+        "approx": true
+      },
+      {
+        "hy": "հունական",
+        "lat": "hoonakan",
+        "de": "griechisch (Herkunft)",
+        "approx": true
+      },
+      {
+        "hy": "հասնել",
+        "lat": "hasnel",
+        "de": "erreichen",
+        "approx": true
+      },
+      {
+        "hy": "օգնել",
+        "lat": "ognel",
+        "de": "helfen",
+        "approx": true
+      },
+      {
+        "hy": "սպանել",
+        "lat": "spanel",
+        "de": "töten",
+        "approx": true
+      },
+      {
+        "hy": "սա",
+        "lat": "sa",
+        "de": "dies hier",
+        "approx": true
+      },
+      {
+        "hy": "բրիտանական",
+        "lat": "britanakan",
+        "de": "britisch",
+        "approx": true
+      },
+      {
+        "hy": "ստեղծում",
+        "lat": "steghtsoom",
+        "de": "Schaffung",
+        "approx": true
+      },
+      {
+        "hy": "հայտ",
+        "lat": "hayt",
+        "de": "Antrag",
+        "approx": true
+      },
+      {
+        "hy": "փորձել",
+        "lat": "pordzel",
+        "de": "versuchen",
+        "approx": true
+      },
+      {
+        "hy": "ընդունում",
+        "lat": "endoonoom",
+        "de": "Empfang",
+        "approx": true
+      },
+      {
+        "hy": "դառնալ",
+        "lat": "darnal",
+        "de": "werden",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 35",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "կանոն",
+        "lat": "kanon",
+        "de": "Regel",
+        "approx": true
+      },
+      {
+        "hy": "գործող",
+        "lat": "gortsogh",
+        "de": "tätig",
+        "approx": true
+      },
+      {
+        "hy": "խորհուրդ",
+        "lat": "khorhoord",
+        "de": "Rat",
+        "approx": true
+      },
+      {
+        "hy": "խումբ",
+        "lat": "khoomb",
+        "de": "Gruppe",
+        "approx": true
+      },
+      {
+        "hy": "քաղաքացիական",
+        "lat": "qaghaqatsiakan",
+        "de": "zivil",
+        "approx": true
+      },
+      {
+        "hy": "որդի",
+        "lat": "vordi",
+        "de": "Sohn",
+        "approx": true
+      },
+      {
+        "hy": "անգլիական",
+        "lat": "angliakan",
+        "de": "englisch (Herkunft)",
+        "approx": true
+      },
+      {
+        "hy": "ծագում",
+        "lat": "tsagoom",
+        "de": "Ursprung",
+        "approx": true
+      },
+      {
+        "hy": "մանկական",
+        "lat": "mankakan",
+        "de": "kindlich",
+        "approx": true
+      },
+      {
+        "hy": "ժամ",
+        "lat": "zham",
+        "de": "Stunde",
+        "approx": true
+      },
+      {
+        "hy": "փոխել",
+        "lat": "pokhel",
+        "de": "ändern",
+        "approx": true
+      },
+      {
+        "hy": "ստեղծագործական",
+        "lat": "steghtsagortsakan",
+        "de": "kreativ",
+        "approx": true
+      },
+      {
+        "hy": "բացասական",
+        "lat": "batsasakan",
+        "de": "negativ",
+        "approx": true
+      },
+      {
+        "hy": "հեռու",
+        "lat": "heroo",
+        "de": "weit weg",
+        "approx": true
+      },
+      {
+        "hy": "օրոք",
+        "lat": "oroq",
+        "de": "zur Zeit von",
+        "approx": true
+      },
+      {
+        "hy": "գրավել",
+        "lat": "gravel",
+        "de": "erobern",
+        "approx": true
+      },
+      {
+        "hy": "ուղիղ",
+        "lat": "ooghigh",
+        "de": "geradeaus",
+        "approx": true
+      },
+      {
+        "hy": "սուր",
+        "lat": "soor",
+        "de": "scharf",
+        "approx": true
+      },
+      {
+        "hy": "գտնվել",
+        "lat": "gtnvel",
+        "de": "sich befinden",
+        "approx": true
+      },
+      {
+        "hy": "գալ",
+        "lat": "gal",
+        "de": "kommen",
+        "approx": true
+      },
+      {
+        "hy": "սուրբ",
+        "lat": "soorb",
+        "de": "heilig",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 36",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "չոր",
+        "lat": "chor",
+        "de": "trocken",
+        "approx": true
+      },
+      {
+        "hy": "լրացուցիչ",
+        "lat": "lratsootsich",
+        "de": "zusätzlich",
+        "approx": true
+      },
+      {
+        "hy": "դերասան",
+        "lat": "derasan",
+        "de": "Schauspieler",
+        "approx": true
+      },
+      {
+        "hy": "համարել",
+        "lat": "hamarel",
+        "de": "halten für",
+        "approx": true
+      },
+      {
+        "hy": "դոլար",
+        "lat": "dolar",
+        "de": "Dollar",
+        "approx": true
+      },
+      {
+        "hy": "ապահովում",
+        "lat": "apahovoom",
+        "de": "Versorgung",
+        "approx": true
+      },
+      {
+        "hy": "պրոֆեսիոնալ",
+        "lat": "profesional",
+        "de": "professionell",
+        "approx": true
+      },
+      {
+        "hy": "ուշադրություն",
+        "lat": "ooshadrootyoon",
+        "de": "Aufmerksamkeit",
+        "approx": true
+      },
+      {
+        "hy": "ինձ",
+        "lat": "indz",
+        "de": "mir / mich",
+        "approx": true
+      },
+      {
+        "hy": "հստակ",
+        "lat": "hstak",
+        "de": "klar",
+        "approx": true
+      },
+      {
+        "hy": "գյուղական",
+        "lat": "gyooghakan",
+        "de": "ländlich",
+        "approx": true
+      },
+      {
+        "hy": "համեմատաբար",
+        "lat": "hamematabar",
+        "de": "vergleichsweise",
+        "approx": true
+      },
+      {
+        "hy": "գրող",
+        "lat": "grogh",
+        "de": "Schriftsteller",
+        "approx": true
+      },
+      {
+        "hy": "ստանալ",
+        "lat": "stanal",
+        "de": "bekommen",
+        "approx": true
+      },
+      {
+        "hy": "նրանից",
+        "lat": "nranits",
+        "de": "von ihm / von ihr",
+        "approx": true
+      },
+      {
+        "hy": "անընդհատ",
+        "lat": "anendhat",
+        "de": "ununterbrochen",
+        "approx": true
+      },
+      {
+        "hy": "հրաժարվել",
+        "lat": "hrazharvel",
+        "de": "verzichten",
+        "approx": true
+      },
+      {
+        "hy": "խփել",
+        "lat": "khpel",
+        "de": "schlagen",
+        "approx": true
+      },
+      {
+        "hy": "կապ",
+        "lat": "kap",
+        "de": "Verbindung",
+        "approx": true
+      },
+      {
+        "hy": "հնագույն",
+        "lat": "hnagooyn",
+        "de": "uralt",
+        "approx": true
+      },
+      {
+        "hy": "նախորդ",
+        "lat": "nakhord",
+        "de": "vorherig",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 37",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "այլևս",
+        "lat": "aylevs",
+        "de": "mehr (bei Verneinung)",
+        "approx": true
+      },
+      {
+        "hy": "պատճառ",
+        "lat": "patchar",
+        "de": "Grund",
+        "approx": true
+      },
+      {
+        "hy": "մնալ",
+        "lat": "mnal",
+        "de": "bleiben",
+        "approx": true
+      },
+      {
+        "hy": "քիմիական",
+        "lat": "qimiakan",
+        "de": "chemisch",
+        "approx": true
+      },
+      {
+        "hy": "տեսակ",
+        "lat": "tesak",
+        "de": "Art",
+        "approx": true
+      },
+      {
+        "hy": "հակառակ",
+        "lat": "hakarak",
+        "de": "entgegengesetzt",
+        "approx": true
+      },
+      {
+        "hy": "յոթ",
+        "lat": "yot",
+        "de": "sieben",
+        "approx": true
+      },
+      {
+        "hy": "ոսկե",
+        "lat": "voske",
+        "de": "golden",
+        "approx": true
+      },
+      {
+        "hy": "ընդունված",
+        "lat": "endoonvats",
+        "de": "üblich",
+        "approx": true
+      },
+      {
+        "hy": "հոգևոր",
+        "lat": "hogevor",
+        "de": "geistlich",
+        "approx": true
+      },
+      {
+        "hy": "հիմք",
+        "lat": "himq",
+        "de": "Basis",
+        "approx": true
+      },
+      {
+        "hy": "ստորին",
+        "lat": "storin",
+        "de": "untere",
+        "approx": true
+      },
+      {
+        "hy": "հսկայական",
+        "lat": "hskayakan",
+        "de": "riesig",
+        "approx": true
+      },
+      {
+        "hy": "վերջնական",
+        "lat": "verjnakan",
+        "de": "endgültig",
+        "approx": true
+      },
+      {
+        "hy": "տեխնիկական",
+        "lat": "tekhnikakan",
+        "de": "technisch",
+        "approx": true
+      },
+      {
+        "hy": "մաս",
+        "lat": "mas",
+        "de": "Teil",
+        "approx": true
+      },
+      {
+        "hy": "պահպանել",
+        "lat": "pahpanel",
+        "de": "bewahren",
+        "approx": true
+      },
+      {
+        "hy": "հասանելի",
+        "lat": "hasaneli",
+        "de": "zugänglich",
+        "approx": true
+      },
+      {
+        "hy": "մուգ",
+        "lat": "moog",
+        "de": "dunkel",
+        "approx": true
+      },
+      {
+        "hy": "ենթարկվել",
+        "lat": "yentarkvel",
+        "de": "sich unterwerfen",
+        "approx": true
+      },
+      {
+        "hy": "պայմանագիր",
+        "lat": "paymanagir",
+        "de": "Vertrag",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 38",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "հիմնադրվել",
+        "lat": "himnadrvel",
+        "de": "gegründet werden",
+        "approx": true
+      },
+      {
+        "hy": "ղեկավար",
+        "lat": "ghekavar",
+        "de": "Leiter",
+        "approx": true
+      },
+      {
+        "hy": "կառուցել",
+        "lat": "karootsel",
+        "de": "bauen",
+        "approx": true
+      },
+      {
+        "hy": "ապագա",
+        "lat": "apaga",
+        "de": "Zukunft",
+        "approx": true
+      },
+      {
+        "hy": "տեսնել",
+        "lat": "tesnel",
+        "de": "sehen",
+        "approx": true
+      },
+      {
+        "hy": "ինքնուրույն",
+        "lat": "inqnoorooyn",
+        "de": "selbstständig",
+        "approx": true
+      },
+      {
+        "hy": "ուղղակի",
+        "lat": "ooghghaki",
+        "de": "direkt",
+        "approx": true
+      },
+      {
+        "hy": "թվական",
+        "lat": "tvakan",
+        "de": "Jahreszahl",
+        "approx": true
+      },
+      {
+        "hy": "արդյունաբերական",
+        "lat": "ardyoonaberakan",
+        "de": "industriell",
+        "approx": true
+      },
+      {
+        "hy": "ծառայել",
+        "lat": "tsarayel",
+        "de": "dienen",
+        "approx": true
+      },
+      {
+        "hy": "պակաս",
+        "lat": "pakas",
+        "de": "weniger",
+        "approx": true
+      },
+      {
+        "hy": "անել",
+        "lat": "anel",
+        "de": "machen",
+        "approx": true
+      },
+      {
+        "hy": "լեռնային",
+        "lat": "lernayin",
+        "de": "bergig",
+        "approx": true
+      },
+      {
+        "hy": "կայուն",
+        "lat": "kayoon",
+        "de": "stabil",
+        "approx": true
+      },
+      {
+        "hy": "այնուամենայնիվ",
+        "lat": "aynooamenayniv",
+        "de": "dennoch",
+        "approx": true
+      },
+      {
+        "hy": "կոչվել",
+        "lat": "kochvel",
+        "de": "heißen",
+        "approx": true
+      },
+      {
+        "hy": "հայտնել",
+        "lat": "haytnel",
+        "de": "mitteilen",
+        "approx": true
+      },
+      {
+        "hy": "նշանավոր",
+        "lat": "nshanavor",
+        "de": "berühmt",
+        "approx": true
+      },
+      {
+        "hy": "ավարտվել",
+        "lat": "avartvel",
+        "de": "enden",
+        "approx": true
+      },
+      {
+        "hy": "հաստատել",
+        "lat": "hastatel",
+        "de": "bestätigen",
+        "approx": true
+      },
+      {
+        "hy": "կենտրոն",
+        "lat": "kentron",
+        "de": "Zentrum",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 39",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "պատմություն",
+        "lat": "patmootyoon",
+        "de": "Geschichte",
+        "approx": true
+      },
+      {
+        "hy": "իրականում",
+        "lat": "irakanoom",
+        "de": "in Wirklichkeit",
+        "approx": true
+      },
+      {
+        "hy": "բավական",
+        "lat": "bavakan",
+        "de": "genug",
+        "approx": true
+      },
+      {
+        "hy": "ամերիկացի",
+        "lat": "amerikatsi",
+        "de": "Amerikaner",
+        "approx": true
+      },
+      {
+        "hy": "թեթև",
+        "lat": "tetev",
+        "de": "leicht (Gewicht)",
+        "approx": true
+      },
+      {
+        "hy": "հռոմեական",
+        "lat": "hromeakan",
+        "de": "römisch",
+        "approx": true
+      },
+      {
+        "hy": "առաջատար",
+        "lat": "arajatar",
+        "de": "führend",
+        "approx": true
+      },
+      {
+        "hy": "պարզապես",
+        "lat": "parzapes",
+        "de": "einfach nur",
+        "approx": true
+      },
+      {
+        "hy": "թուրքական",
+        "lat": "toorqakan",
+        "de": "türkisch (Herkunft)",
+        "approx": true
+      },
+      {
+        "hy": "վայրի",
+        "lat": "vayri",
+        "de": "wild",
+        "approx": true
+      },
+      {
+        "hy": "տնային",
+        "lat": "tnayin",
+        "de": "häuslich",
+        "approx": true
+      },
+      {
+        "hy": "ներկա",
+        "lat": "nerka",
+        "de": "anwesend",
+        "approx": true
+      },
+      {
+        "hy": "համակարգ",
+        "lat": "hamakarg",
+        "de": "System",
+        "approx": true
+      },
+      {
+        "hy": "երեխա",
+        "lat": "yerekha",
+        "de": "Kind",
+        "approx": true
+      },
+      {
+        "hy": "կար",
+        "lat": "kar",
+        "de": "es gab (Singular)",
+        "approx": true
+      },
+      {
+        "hy": "նախնական",
+        "lat": "nakhnakan",
+        "de": "vorläufig",
+        "approx": true
+      },
+      {
+        "hy": "ներկայումս",
+        "lat": "nerkayooms",
+        "de": "derzeit",
+        "approx": true
+      },
+      {
+        "hy": "ուրիշ",
+        "lat": "oorish",
+        "de": "anders",
+        "approx": true
+      },
+      {
+        "hy": "վառ",
+        "lat": "var",
+        "de": "leuchtend",
+        "approx": true
+      },
+      {
+        "hy": "միջնադարյան",
+        "lat": "mijnadaryan",
+        "de": "mittelalterlich",
+        "approx": true
+      },
+      {
+        "hy": "յուրահատուկ",
+        "lat": "yoorahatook",
+        "de": "einzigartig",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 40",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "անհատական",
+        "lat": "anhatakan",
+        "de": "individuell",
+        "approx": true
+      },
+      {
+        "hy": "ամբողջովին",
+        "lat": "amboghjovin",
+        "de": "gänzlich",
+        "approx": true
+      },
+      {
+        "hy": "կրթություն",
+        "lat": "krtootyoon",
+        "de": "Bildung",
+        "approx": true
+      },
+      {
+        "hy": "ուղարկել",
+        "lat": "oogharkel",
+        "de": "schicken",
+        "approx": true
+      },
+      {
+        "hy": "հանրային",
+        "lat": "hanrayin",
+        "de": "öffentlich",
+        "approx": true
+      },
+      {
+        "hy": "պատասխան",
+        "lat": "pataskhan",
+        "de": "Antwort",
+        "approx": true
+      },
+      {
+        "hy": "ընտրվել",
+        "lat": "entrvel",
+        "de": "gewählt werden",
+        "approx": true
+      },
+      {
+        "hy": "խաղ",
+        "lat": "khagh",
+        "de": "Spiel",
+        "approx": true
+      },
+      {
+        "hy": "մանր",
+        "lat": "manr",
+        "de": "fein",
+        "approx": true
+      },
+      {
+        "hy": "զուգահեռ",
+        "lat": "zoogaher",
+        "de": "parallel",
+        "approx": true
+      },
+      {
+        "hy": "արաբական",
+        "lat": "arabakan",
+        "de": "arabisch (Herkunft)",
+        "approx": true
+      },
+      {
+        "hy": "կից",
+        "lat": "kits",
+        "de": "angrenzend",
+        "approx": true
+      },
+      {
+        "hy": "ընտանեկան",
+        "lat": "entanekan",
+        "de": "familiär",
+        "approx": true
+      },
+      {
+        "hy": "թեև",
+        "lat": "teev",
+        "de": "obgleich",
+        "approx": true
+      },
+      {
+        "hy": "ձգտում",
+        "lat": "dzgtoom",
+        "de": "Streben",
+        "approx": true
+      },
+      {
+        "hy": "շրջան",
+        "lat": "shrjan",
+        "de": "Bezirk",
+        "approx": true
+      },
+      {
+        "hy": "հոգեբանական",
+        "lat": "hogebanakan",
+        "de": "psychologisch",
+        "approx": true
+      },
+      {
+        "hy": "տաք",
+        "lat": "taq",
+        "de": "warm",
+        "approx": true
+      },
+      {
+        "hy": "ուստի",
+        "lat": "oosti",
+        "de": "deshalb",
+        "approx": true
+      },
+      {
+        "hy": "ելույթ",
+        "lat": "yelooyt",
+        "de": "Auftritt",
+        "approx": true
+      },
+      {
+        "hy": "եզրափակիչ",
+        "lat": "yezrapakich",
+        "de": "Finale",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 41",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "որքան",
+        "lat": "vorqan",
+        "de": "wie viel",
+        "approx": true
+      },
+      {
+        "hy": "ռեժիսոր",
+        "lat": "rezhisor",
+        "de": "Regisseur",
+        "approx": true
+      },
+      {
+        "hy": "լրիվ",
+        "lat": "lriv",
+        "de": "vollständig",
+        "approx": true
+      },
+      {
+        "hy": "դերասանուհի",
+        "lat": "derasanoohi",
+        "de": "Schauspielerin",
+        "approx": true
+      },
+      {
+        "hy": "չորրորդ",
+        "lat": "chorrord",
+        "de": "vierte",
+        "approx": true
+      },
+      {
+        "hy": "հաղթանակ",
+        "lat": "haghtanak",
+        "de": "Sieg",
+        "approx": true
+      },
+      {
+        "hy": "նկարիչ",
+        "lat": "nkarich",
+        "de": "Maler",
+        "approx": true
+      },
+      {
+        "hy": "իտալական",
+        "lat": "italakan",
+        "de": "italienisch (Herkunft)",
+        "approx": true
+      },
+      {
+        "hy": "էլեկտրական",
+        "lat": "elektrakan",
+        "de": "elektrisch",
+        "approx": true
+      },
+      {
+        "hy": "միանգամից",
+        "lat": "miangamits",
+        "de": "auf einmal",
+        "approx": true
+      },
+      {
+        "hy": "մասնագիտական",
+        "lat": "masnagitakan",
+        "de": "beruflich",
+        "approx": true
+      },
+      {
+        "hy": "տղամարդ",
+        "lat": "tghamard",
+        "de": "Mann",
+        "approx": true
+      },
+      {
+        "hy": "տարածք",
+        "lat": "taratsq",
+        "de": "Gebiet",
+        "approx": true
+      },
+      {
+        "hy": "ամուսնացած",
+        "lat": "amoosnatsats",
+        "de": "verheiratet",
+        "approx": true
+      },
+      {
+        "hy": "առաջարկել",
+        "lat": "arajarkel",
+        "de": "vorschlagen",
+        "approx": true
+      },
+      {
+        "hy": "աշխատանք",
+        "lat": "ashkhatanq",
+        "de": "Arbeit",
+        "approx": true
+      },
+      {
+        "hy": "լքել",
+        "lat": "lqel",
+        "de": "verlassen",
+        "approx": true
+      },
+      {
+        "hy": "դիմաց",
+        "lat": "dimats",
+        "de": "gegenüber",
+        "approx": true
+      },
+      {
+        "hy": "թիվ",
+        "lat": "tiv",
+        "de": "Zahl",
+        "approx": true
+      },
+      {
+        "hy": "գործիչ",
+        "lat": "gortsich",
+        "de": "Persönlichkeit",
+        "approx": true
+      },
+      {
+        "hy": "ֆիլմ",
+        "lat": "film",
+        "de": "Film",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 42",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "կոչում",
+        "lat": "kochoom",
+        "de": "Titel",
+        "approx": true
+      },
+      {
+        "hy": "ընտրել",
+        "lat": "entrel",
+        "de": "wählen",
+        "approx": true
+      },
+      {
+        "hy": "իսկական",
+        "lat": "iskakan",
+        "de": "echt",
+        "approx": true
+      },
+      {
+        "hy": "ներքո",
+        "lat": "nerqo",
+        "de": "unter",
+        "approx": true
+      },
+      {
+        "hy": "մշտապես",
+        "lat": "mshtapes",
+        "de": "ständig",
+        "approx": true
+      },
+      {
+        "hy": "հրատարակել",
+        "lat": "hratarakel",
+        "de": "veröffentlichen",
+        "approx": true
+      },
+      {
+        "hy": "նեղ",
+        "lat": "negh",
+        "de": "eng",
+        "approx": true
+      },
+      {
+        "hy": "աստիճան",
+        "lat": "astichan",
+        "de": "Stufe",
+        "approx": true
+      },
+      {
+        "hy": "այսօր",
+        "lat": "aysor",
+        "de": "heute",
+        "approx": true
+      },
+      {
+        "hy": "առջև",
+        "lat": "arjev",
+        "de": "vor (räumlich)",
+        "approx": true
+      },
+      {
+        "hy": "այսինքն",
+        "lat": "aysinqn",
+        "de": "das heißt",
+        "approx": true
+      },
+      {
+        "hy": "թողարկել",
+        "lat": "togharkel",
+        "de": "herausgeben",
+        "approx": true
+      },
+      {
+        "hy": "առևտրային",
+        "lat": "arevtrayin",
+        "de": "kommerziell",
+        "approx": true
+      },
+      {
+        "hy": "գյուղատնտեսական",
+        "lat": "gyooghatntesakan",
+        "de": "landwirtschaftlich",
+        "approx": true
+      },
+      {
+        "hy": "կրտսեր",
+        "lat": "krtser",
+        "de": "jünger",
+        "approx": true
+      },
+      {
+        "hy": "նորմալ",
+        "lat": "normal",
+        "de": "normal",
+        "approx": true
+      },
+      {
+        "hy": "իբրև",
+        "lat": "ibrev",
+        "de": "als ob",
+        "approx": true
+      },
+      {
+        "hy": "կտրուկ",
+        "lat": "ktrook",
+        "de": "abrupt",
+        "approx": true
+      },
+      {
+        "hy": "ամենաբարձր",
+        "lat": "amenabardzr",
+        "de": "höchste",
+        "approx": true
+      },
+      {
+        "hy": "կազմակերպել",
+        "lat": "kazmakerpel",
+        "de": "organisieren",
+        "approx": true
+      },
+      {
+        "hy": "րոպե",
+        "lat": "rope",
+        "de": "Minute",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 43",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "մեզ",
+        "lat": "mez",
+        "de": "uns",
+        "approx": true
+      },
+      {
+        "hy": "սկիզբ",
+        "lat": "skizb",
+        "de": "Anfang",
+        "approx": true
+      },
+      {
+        "hy": "պատրաստ",
+        "lat": "patrast",
+        "de": "bereit",
+        "approx": true
+      },
+      {
+        "hy": "նկարագրել",
+        "lat": "nkaragrel",
+        "de": "beschreiben",
+        "approx": true
+      },
+      {
+        "hy": "կլինի",
+        "lat": "klini",
+        "de": "wird sein",
+        "approx": true
+      },
+      {
+        "hy": "արդյոք",
+        "lat": "ardyoq",
+        "de": "ob",
+        "approx": true
+      },
+      {
+        "hy": "առավելագույն",
+        "lat": "aravelagooyn",
+        "de": "maximal",
+        "approx": true
+      },
+      {
+        "hy": "մինչդեռ",
+        "lat": "minchder",
+        "de": "während hingegen",
+        "approx": true
+      },
+      {
+        "hy": "օգտակար",
+        "lat": "ogtakar",
+        "de": "nützlich",
+        "approx": true
+      },
+      {
+        "hy": "կրել",
+        "lat": "krel",
+        "de": "tragen",
+        "approx": true
+      },
+      {
+        "hy": "սխալ",
+        "lat": "skhal",
+        "de": "Fehler",
+        "approx": true
+      },
+      {
+        "hy": "հավաքել",
+        "lat": "havaqel",
+        "de": "sammeln",
+        "approx": true
+      },
+      {
+        "hy": "ութ",
+        "lat": "oot",
+        "de": "acht",
+        "approx": true
+      },
+      {
+        "hy": "բոլորը",
+        "lat": "bolore",
+        "de": "alle zusammen",
+        "approx": true
+      },
+      {
+        "hy": "բացվել",
+        "lat": "batsvel",
+        "de": "sich öffnen",
+        "approx": true
+      },
+      {
+        "hy": "կեղծ",
+        "lat": "keghts",
+        "de": "falsch",
+        "approx": true
+      },
+      {
+        "hy": "հարևան",
+        "lat": "harevan",
+        "de": "Nachbar",
+        "approx": true
+      },
+      {
+        "hy": "անձ",
+        "lat": "andz",
+        "de": "Person",
+        "approx": true
+      },
+      {
+        "hy": "վտանգավոր",
+        "lat": "vtangavor",
+        "de": "gefährlich",
+        "approx": true
+      },
+      {
+        "hy": "կային",
+        "lat": "kayin",
+        "de": "es gab (Plural)",
+        "approx": true
+      },
+      {
+        "hy": "դպրոցական",
+        "lat": "dprotsakan",
+        "de": "schulisch",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 44",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "վերջ",
+        "lat": "verj",
+        "de": "Ende",
+        "approx": true
+      },
+      {
+        "hy": "ուսումնասիրել",
+        "lat": "oosoomnasirel",
+        "de": "untersuchen",
+        "approx": true
+      },
+      {
+        "hy": "կանոնավոր",
+        "lat": "kanonavor",
+        "de": "regelmäßig",
+        "approx": true
+      },
+      {
+        "hy": "արհեստական",
+        "lat": "arhestakan",
+        "de": "künstlich",
+        "approx": true
+      },
+      {
+        "hy": "հայրենի",
+        "lat": "hayreni",
+        "de": "heimisch",
+        "approx": true
+      },
+      {
+        "hy": "կաթոլիկ",
+        "lat": "katolik",
+        "de": "katholisch",
+        "approx": true
+      },
+      {
+        "hy": "ակտիվորեն",
+        "lat": "aktivoren",
+        "de": "aktiv (Adverb)",
+        "approx": true
+      },
+      {
+        "hy": "անգլերեն",
+        "lat": "angleren",
+        "de": "Englisch",
+        "approx": true
+      },
+      {
+        "hy": "ընդհանրապես",
+        "lat": "endhanrapes",
+        "de": "überhaupt",
+        "approx": true
+      },
+      {
+        "hy": "զանգվածային",
+        "lat": "zangvatsayin",
+        "de": "massenhaft",
+        "approx": true
+      },
+      {
+        "hy": "առաջնային",
+        "lat": "arajnayin",
+        "de": "vorrangig",
+        "approx": true
+      },
+      {
+        "hy": "օգնություն",
+        "lat": "ognootyoon",
+        "de": "Hilfe",
+        "approx": true
+      },
+      {
+        "hy": "գոլ",
+        "lat": "gol",
+        "de": "Tor (Sport)",
+        "approx": true
+      },
+      {
+        "hy": "օտար",
+        "lat": "otar",
+        "de": "fremd",
+        "approx": true
+      },
+      {
+        "hy": "միայնակ",
+        "lat": "miaynak",
+        "de": "allein",
+        "approx": true
+      },
+      {
+        "hy": "ճշգրիտ",
+        "lat": "chshgrit",
+        "de": "präzise",
+        "approx": true
+      },
+      {
+        "hy": "նմանատիպ",
+        "lat": "nmanatip",
+        "de": "ähnlich",
+        "approx": true
+      },
+      {
+        "hy": "եկեղեցի",
+        "lat": "yekeghetsi",
+        "de": "Kirche",
+        "approx": true
+      },
+      {
+        "hy": "բժիշկ",
+        "lat": "bzhishk",
+        "de": "Arzt",
+        "approx": true
+      },
+      {
+        "hy": "կենսաբանական",
+        "lat": "kensabanakan",
+        "de": "biologisch",
+        "approx": true
+      },
+      {
+        "hy": "հրեական",
+        "lat": "hreakan",
+        "de": "jüdisch",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 45",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "առավոտյան",
+        "lat": "aravotyan",
+        "de": "morgens",
+        "approx": true
+      },
+      {
+        "hy": "առնվազն",
+        "lat": "arnvazn",
+        "de": "mindestens",
+        "approx": true
+      },
+      {
+        "hy": "համանուն",
+        "lat": "hamanoon",
+        "de": "gleichnamig",
+        "approx": true
+      },
+      {
+        "hy": "հանգիստ",
+        "lat": "hangist",
+        "de": "ruhig",
+        "approx": true
+      },
+      {
+        "hy": "նախարար",
+        "lat": "nakharar",
+        "de": "Minister",
+        "approx": true
+      },
+      {
+        "hy": "եկեղեցական",
+        "lat": "yekeghetsakan",
+        "de": "kirchlich",
+        "approx": true
+      },
+      {
+        "hy": "հասարակ",
+        "lat": "hasarak",
+        "de": "einfach (gewöhnlich)",
+        "approx": true
+      },
+      {
+        "hy": "փակ",
+        "lat": "pak",
+        "de": "geschlossen",
+        "approx": true
+      },
+      {
+        "hy": "դատական",
+        "lat": "datakan",
+        "de": "gerichtlich",
+        "approx": true
+      },
+      {
+        "hy": "պես",
+        "lat": "pes",
+        "de": "wie (Vergleich)",
+        "approx": true
+      },
+      {
+        "hy": "գումար",
+        "lat": "goomar",
+        "de": "Summe",
+        "approx": true
+      },
+      {
+        "hy": "էլեկտրոնային",
+        "lat": "elektronayin",
+        "de": "elektronisch",
+        "approx": true
+      },
+      {
+        "hy": "հաստատում",
+        "lat": "hastatoom",
+        "de": "Bestätigung",
+        "approx": true
+      },
+      {
+        "hy": "բազմիցս",
+        "lat": "bazmitss",
+        "de": "mehrmals",
+        "approx": true
+      },
+      {
+        "hy": "նպաստել",
+        "lat": "npastel",
+        "de": "fördern",
+        "approx": true
+      },
+      {
+        "hy": "պարտադիր",
+        "lat": "partadir",
+        "de": "verpflichtend",
+        "approx": true
+      },
+      {
+        "hy": "հարյուր",
+        "lat": "haryoor",
+        "de": "hundert",
+        "approx": true
+      },
+      {
+        "hy": "միջոց",
+        "lat": "mijots",
+        "de": "Mittel",
+        "approx": true
+      },
+      {
+        "hy": "սիրելի",
+        "lat": "sireli",
+        "de": "lieb",
+        "approx": true
+      },
+      {
+        "hy": "հայտնաբերել",
+        "lat": "haytnaberel",
+        "de": "entdecken",
+        "approx": true
+      },
+      {
+        "hy": "նպատակ",
+        "lat": "npatak",
+        "de": "Ziel",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 46",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "ժամանակավոր",
+        "lat": "zhamanakavor",
+        "de": "vorübergehend",
+        "approx": true
+      },
+      {
+        "hy": "նշանակալի",
+        "lat": "nshanakali",
+        "de": "bedeutend",
+        "approx": true
+      },
+      {
+        "hy": "տրվել",
+        "lat": "trvel",
+        "de": "gegeben werden",
+        "approx": true
+      },
+      {
+        "hy": "դուստր",
+        "lat": "doostr",
+        "de": "Tochter",
+        "approx": true
+      },
+      {
+        "hy": "պահել",
+        "lat": "pahel",
+        "de": "halten",
+        "approx": true
+      },
+      {
+        "hy": "համարյա",
+        "lat": "hamarya",
+        "de": "beinahe",
+        "approx": true
+      },
+      {
+        "hy": "գիշերային",
+        "lat": "gisherayin",
+        "de": "nächtlich",
+        "approx": true
+      },
+      {
+        "hy": "մեկնել",
+        "lat": "meknel",
+        "de": "abreisen",
+        "approx": true
+      },
+      {
+        "hy": "անմիջական",
+        "lat": "anmijakan",
+        "de": "unmittelbar",
+        "approx": true
+      },
+      {
+        "hy": "վայր",
+        "lat": "vayr",
+        "de": "Ort",
+        "approx": true
+      },
+      {
+        "hy": "շուտ",
+        "lat": "shoot",
+        "de": "früh",
+        "approx": true
+      },
+      {
+        "hy": "ճարտարապետ",
+        "lat": "chartarapet",
+        "de": "Architekt",
+        "approx": true
+      },
+      {
+        "hy": "թագավոր",
+        "lat": "tagavor",
+        "de": "König",
+        "approx": true
+      },
+      {
+        "hy": "վերադառնալ",
+        "lat": "veradarnal",
+        "de": "zurückkehren",
+        "approx": true
+      },
+      {
+        "hy": "մշակել",
+        "lat": "mshakel",
+        "de": "bearbeiten",
+        "approx": true
+      },
+      {
+        "hy": "բավարար",
+        "lat": "bavarar",
+        "de": "ausreichend",
+        "approx": true
+      },
+      {
+        "hy": "միասնական",
+        "lat": "miasnakan",
+        "de": "einheitlich",
+        "approx": true
+      },
+      {
+        "hy": "բարակ",
+        "lat": "barak",
+        "de": "dünn",
+        "approx": true
+      },
+      {
+        "hy": "կես",
+        "lat": "kes",
+        "de": "halb",
+        "approx": true
+      },
+      {
+        "hy": "եզակի",
+        "lat": "yezaki",
+        "de": "einzigartig",
+        "approx": true
+      },
+      {
+        "hy": "բացարձակ",
+        "lat": "batsardzak",
+        "de": "absolut",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 47",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "կիրառել",
+        "lat": "kirarel",
+        "de": "anwenden",
+        "approx": true
+      },
+      {
+        "hy": "պատասխանատու",
+        "lat": "pataskhanatoo",
+        "de": "verantwortlich",
+        "approx": true
+      },
+      {
+        "hy": "զոհվել",
+        "lat": "zohvel",
+        "de": "umkommen",
+        "approx": true
+      },
+      {
+        "hy": "մուտք",
+        "lat": "mootq",
+        "de": "Eingang",
+        "approx": true
+      },
+      {
+        "hy": "պաշտպանել",
+        "lat": "pashtpanel",
+        "de": "schützen",
+        "approx": true
+      },
+      {
+        "hy": "ուր",
+        "lat": "oor",
+        "de": "wohin",
+        "approx": true
+      },
+      {
+        "hy": "այդքան",
+        "lat": "aydqan",
+        "de": "so viel",
+        "approx": true
+      },
+      {
+        "hy": "տասը",
+        "lat": "tase",
+        "de": "zehn",
+        "approx": true
+      },
+      {
+        "hy": "երգ",
+        "lat": "yerg",
+        "de": "Lied",
+        "approx": true
+      },
+      {
+        "hy": "հարցում",
+        "lat": "hartsoom",
+        "de": "Umfrage",
+        "approx": true
+      },
+      {
+        "hy": "մրցանակ",
+        "lat": "mrtsanak",
+        "de": "Auszeichnung",
+        "approx": true
+      },
+      {
+        "hy": "հաճախակի",
+        "lat": "hachakhaki",
+        "de": "häufig",
+        "approx": true
+      },
+      {
+        "hy": "երկիր",
+        "lat": "yerkir",
+        "de": "Land",
+        "approx": true
+      },
+      {
+        "hy": "կյանք",
+        "lat": "kyanq",
+        "de": "Leben",
+        "approx": true
+      },
+      {
+        "hy": "գնալ",
+        "lat": "gnal",
+        "de": "gehen",
+        "approx": true
+      },
+      {
+        "hy": "ետ",
+        "lat": "yet",
+        "de": "zurück",
+        "approx": true
+      },
+      {
+        "hy": "կարիք",
+        "lat": "kariq",
+        "de": "Bedarf",
+        "approx": true
+      },
+      {
+        "hy": "կոչ",
+        "lat": "koch",
+        "de": "Aufruf",
+        "approx": true
+      },
+      {
+        "hy": "դիմել",
+        "lat": "dimel",
+        "de": "sich wenden an",
+        "approx": true
+      },
+      {
+        "hy": "տեսանելի",
+        "lat": "tesaneli",
+        "de": "sichtbar",
+        "approx": true
+      },
+      {
+        "hy": "ջուր",
+        "lat": "joor",
+        "de": "Wasser",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 48",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "նախ",
+        "lat": "nakh",
+        "de": "zuerst",
+        "approx": true
+      },
+      {
+        "hy": "գիրք",
+        "lat": "girq",
+        "de": "Buch",
+        "approx": true
+      },
+      {
+        "hy": "հարթ",
+        "lat": "hart",
+        "de": "flach",
+        "approx": true
+      },
+      {
+        "hy": "ամուր",
+        "lat": "amoor",
+        "de": "fest",
+        "approx": true
+      },
+      {
+        "hy": "ձև",
+        "lat": "dzev",
+        "de": "Form",
+        "approx": true
+      },
+      {
+        "hy": "իրենք",
+        "lat": "irenq",
+        "de": "sie selbst",
+        "approx": true
+      },
+      {
+        "hy": "այցելել",
+        "lat": "aytselel",
+        "de": "besuchen",
+        "approx": true
+      },
+      {
+        "hy": "հիանալի",
+        "lat": "hianali",
+        "de": "ausgezeichnet",
+        "approx": true
+      },
+      {
+        "hy": "ազդել",
+        "lat": "azdel",
+        "de": "beeinflussen",
+        "approx": true
+      },
+      {
+        "hy": "պրոֆեսոր",
+        "lat": "profesor",
+        "de": "Professor",
+        "approx": true
+      },
+      {
+        "hy": "դաշնային",
+        "lat": "dashnayin",
+        "de": "föderal",
+        "approx": true
+      },
+      {
+        "hy": "սահմանափակ",
+        "lat": "sahmanapak",
+        "de": "begrenzt",
+        "approx": true
+      },
+      {
+        "hy": "կոնկրետ",
+        "lat": "konkret",
+        "de": "konkret",
+        "approx": true
+      },
+      {
+        "hy": "սահմանում",
+        "lat": "sahmanoom",
+        "de": "Definition",
+        "approx": true
+      },
+      {
+        "hy": "հաստ",
+        "lat": "hast",
+        "de": "dick",
+        "approx": true
+      },
+      {
+        "hy": "խիտ",
+        "lat": "khit",
+        "de": "dicht",
+        "approx": true
+      },
+      {
+        "hy": "նվաճել",
+        "lat": "nvachel",
+        "de": "erobern",
+        "approx": true
+      },
+      {
+        "hy": "լիովին",
+        "lat": "liovin",
+        "de": "vollkommen",
+        "approx": true
+      },
+      {
+        "hy": "բարոյական",
+        "lat": "baroyakan",
+        "de": "moralisch",
+        "approx": true
+      },
+      {
+        "hy": "հետևաբար",
+        "lat": "hetevabar",
+        "de": "folglich",
+        "approx": true
+      },
+      {
+        "hy": "մանկավարժական",
+        "lat": "mankavarzhakan",
+        "de": "pädagogisch",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 49",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "անհաջող",
+        "lat": "anhajogh",
+        "de": "erfolglos",
+        "approx": true
+      },
+      {
+        "hy": "կիրառում",
+        "lat": "kiraroom",
+        "de": "Anwendung",
+        "approx": true
+      },
+      {
+        "hy": "կիլոմետր",
+        "lat": "kilometr",
+        "de": "Kilometer",
+        "approx": true
+      },
+      {
+        "hy": "խաղաղ",
+        "lat": "khaghagh",
+        "de": "friedlich",
+        "approx": true
+      },
+      {
+        "hy": "զույգ",
+        "lat": "zooyg",
+        "de": "Paar",
+        "approx": true
+      },
+      {
+        "hy": "թանկարժեք",
+        "lat": "tankarzheq",
+        "de": "wertvoll",
+        "approx": true
+      },
+      {
+        "hy": "միջով",
+        "lat": "mijov",
+        "de": "durch",
+        "approx": true
+      },
+      {
+        "hy": "բաժին",
+        "lat": "bazhin",
+        "de": "Abteilung",
+        "approx": true
+      },
+      {
+        "hy": "փրկել",
+        "lat": "prkel",
+        "de": "retten",
+        "approx": true
+      },
+      {
+        "hy": "հորիզոնական",
+        "lat": "horizonakan",
+        "de": "waagerecht",
+        "approx": true
+      },
+      {
+        "hy": "վաճառել",
+        "lat": "vacharel",
+        "de": "verkaufen",
+        "approx": true
+      },
+      {
+        "hy": "անձամբ",
+        "lat": "andzamb",
+        "de": "persönlich (selbst)",
+        "approx": true
+      },
+      {
+        "hy": "անցնել",
+        "lat": "antsnel",
+        "de": "vorbeigehen",
+        "approx": true
+      },
+      {
+        "hy": "ճանապարհ",
+        "lat": "chanaparh",
+        "de": "Weg",
+        "approx": true
+      },
+      {
+        "hy": "պատերազմ",
+        "lat": "paterazm",
+        "de": "Krieg",
+        "approx": true
+      },
+      {
+        "hy": "պատրաստել",
+        "lat": "patrastel",
+        "de": "vorbereiten",
+        "approx": true
+      },
+      {
+        "hy": "հույս",
+        "lat": "hooys",
+        "de": "Hoffnung",
+        "approx": true
+      },
+      {
+        "hy": "բացել",
+        "lat": "batsel",
+        "de": "öffnen",
+        "approx": true
+      },
+      {
+        "hy": "էի",
+        "lat": "ei",
+        "de": "ich war",
+        "approx": true
+      },
+      {
+        "hy": "տնօրեն",
+        "lat": "tnoren",
+        "de": "Direktor",
+        "approx": true
+      },
+      {
+        "hy": "ենթակա",
+        "lat": "yentaka",
+        "de": "Subjekt",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 50",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "բաժանվել",
+        "lat": "bazhanvel",
+        "de": "sich trennen",
+        "approx": true
+      },
+      {
+        "hy": "բնույթ",
+        "lat": "bnooyt",
+        "de": "Charakter",
+        "approx": true
+      },
+      {
+        "hy": "իսպանական",
+        "lat": "ispanakan",
+        "de": "spanisch (Herkunft)",
+        "approx": true
+      },
+      {
+        "hy": "քառակուսի",
+        "lat": "qarakoosi",
+        "de": "Quadrat",
+        "approx": true
+      },
+      {
+        "hy": "դար",
+        "lat": "dar",
+        "de": "Jahrhundert",
+        "approx": true
+      },
+      {
+        "hy": "ուժ",
+        "lat": "oozh",
+        "de": "Kraft",
+        "approx": true
+      },
+      {
+        "hy": "դաժան",
+        "lat": "dazhan",
+        "de": "grausam",
+        "approx": true
+      },
+      {
+        "hy": "վերջնականապես",
+        "lat": "verjnakanapes",
+        "de": "endgültig (Adverb)",
+        "approx": true
+      },
+      {
+        "hy": "կարևորագույն",
+        "lat": "karevoragooyn",
+        "de": "wichtigste",
+        "approx": true
+      },
+      {
+        "hy": "տարբերակ",
+        "lat": "tarberak",
+        "de": "Variante",
+        "approx": true
+      },
+      {
+        "hy": "ապահովել",
+        "lat": "apahovel",
+        "de": "sicherstellen",
+        "approx": true
+      },
+      {
+        "hy": "աշխատող",
+        "lat": "ashkhatogh",
+        "de": "Mitarbeiter",
+        "approx": true
+      },
+      {
+        "hy": "թվային",
+        "lat": "tvayin",
+        "de": "digital",
+        "approx": true
+      },
+      {
+        "hy": "հեղափոխական",
+        "lat": "heghapokhakan",
+        "de": "revolutionär",
+        "approx": true
+      },
+      {
+        "hy": "իրավական",
+        "lat": "iravakan",
+        "de": "rechtlich",
+        "approx": true
+      },
+      {
+        "hy": "նյարդային",
+        "lat": "nyardayin",
+        "de": "nervös",
+        "approx": true
+      },
+      {
+        "hy": "հետևել",
+        "lat": "hetevel",
+        "de": "folgen",
+        "approx": true
+      },
+      {
+        "hy": "լի",
+        "lat": "li",
+        "de": "voll",
+        "approx": true
+      },
+      {
+        "hy": "տեսք",
+        "lat": "tesq",
+        "de": "Aussehen",
+        "approx": true
+      },
+      {
+        "hy": "աշխարհագրական",
+        "lat": "ashkharhagrakan",
+        "de": "geografisch",
+        "approx": true
+      },
+      {
+        "hy": "վերջապես",
+        "lat": "verjapes",
+        "de": "endlich",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 51",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "մեկնում",
+        "lat": "meknoom",
+        "de": "Abreise",
+        "approx": true
+      },
+      {
+        "hy": "մասնակցություն",
+        "lat": "masnaktsootyoon",
+        "de": "Teilnahme",
+        "approx": true
+      },
+      {
+        "hy": "ճապոնական",
+        "lat": "chaponakan",
+        "de": "japanisch (Herkunft)",
+        "approx": true
+      },
+      {
+        "hy": "դանդաղ",
+        "lat": "dandagh",
+        "de": "langsam",
+        "approx": true
+      },
+      {
+        "hy": "տարօրինակ",
+        "lat": "tarorinak",
+        "de": "seltsam",
+        "approx": true
+      },
+      {
+        "hy": "մաքուր",
+        "lat": "maqoor",
+        "de": "sauber",
+        "approx": true
+      },
+      {
+        "hy": "վարել",
+        "lat": "varel",
+        "de": "fahren (steuern)",
+        "approx": true
+      },
+      {
+        "hy": "ընդդեմ",
+        "lat": "enddem",
+        "de": "gegen",
+        "approx": true
+      },
+      {
+        "hy": "զանազան",
+        "lat": "zanazan",
+        "de": "verschiedenartig",
+        "approx": true
+      },
+      {
+        "hy": "ֆրանսիացի",
+        "lat": "fransiatsi",
+        "de": "Franzose",
+        "approx": true
+      },
+      {
+        "hy": "աշխարհ",
+        "lat": "ashkharh",
+        "de": "Welt",
+        "approx": true
+      },
+      {
+        "hy": "մանրամասն",
+        "lat": "manramasn",
+        "de": "ausführlich",
+        "approx": true
+      },
+      {
+        "hy": "կողմ",
+        "lat": "koghm",
+        "de": "Seite",
+        "approx": true
+      },
+      {
+        "hy": "պատմել",
+        "lat": "patmel",
+        "de": "erzählen",
+        "approx": true
+      },
+      {
+        "hy": "պարտություն",
+        "lat": "partootyoon",
+        "de": "Niederlage",
+        "approx": true
+      },
+      {
+        "hy": "խաղալ",
+        "lat": "khaghal",
+        "de": "spielen",
+        "approx": true
+      },
+      {
+        "hy": "միլիարդ",
+        "lat": "miliard",
+        "de": "Milliarde",
+        "approx": true
+      },
+      {
+        "hy": "հիվանդ",
+        "lat": "hivand",
+        "de": "krank",
+        "approx": true
+      },
+      {
+        "hy": "կնքել",
+        "lat": "knqel",
+        "de": "besiegeln",
+        "approx": true
+      },
+      {
+        "hy": "հավատարիմ",
+        "lat": "havatarim",
+        "de": "treu",
+        "approx": true
+      },
+      {
+        "hy": "չինական",
+        "lat": "chinakan",
+        "de": "chinesisch (Herkunft)",
+        "approx": true
+      }
+    ]
+  },
+  {
+    "title": "Grundwortschatz 52",
+    "source": "Wiktionary",
+    "cards": [
+      {
+        "hy": "կազմակերպում",
+        "lat": "kazmakerpoom",
+        "de": "Organisation",
+        "approx": true
+      },
+      {
+        "hy": "հազարավոր",
+        "lat": "hazaravor",
+        "de": "Tausende",
+        "approx": true
+      },
+      {
+        "hy": "ղեկավարել",
+        "lat": "ghekavarel",
+        "de": "leiten",
+        "approx": true
+      },
+      {
+        "hy": "արդյունք",
+        "lat": "ardyoonq",
+        "de": "Ergebnis",
+        "approx": true
+      },
+      {
+        "hy": "բջջային",
+        "lat": "bjjayin",
+        "de": "mobil",
+        "approx": true
+      },
+      {
+        "hy": "ակնհայտ",
+        "lat": "aknhayt",
+        "de": "offensichtlich",
+        "approx": true
+      },
+      {
+        "hy": "հետաքրքրություն",
+        "lat": "hetaqrqrootyoon",
+        "de": "Interesse",
+        "approx": true
+      },
+      {
+        "hy": "հերթական",
+        "lat": "hertakan",
+        "de": "nächste",
+        "approx": true
+      },
+      {
+        "hy": "հետաքրքիր",
+        "lat": "hetaqrqir",
+        "de": "interessant",
+        "approx": true
+      },
+      {
+        "hy": "անուն",
+        "lat": "anoon",
+        "de": "Name",
+        "approx": true
+      },
+      {
+        "hy": "հարավ",
+        "lat": "harav",
+        "de": "Süden",
+        "approx": true
+      },
+      {
+        "hy": "խնդիր",
+        "lat": "khndir",
+        "de": "Problem",
+        "approx": true
+      },
+      {
+        "hy": "երեկոյան",
+        "lat": "yerekoyan",
+        "de": "abends",
+        "approx": true
+      },
+      {
+        "hy": "արծաթե",
+        "lat": "artsate",
+        "de": "silbern",
+        "approx": true
+      },
+      {
+        "hy": "փոխարինել",
+        "lat": "pokharinel",
+        "de": "ersetzen",
+        "approx": true
+      },
+      {
+        "hy": "տևել",
+        "lat": "tevel",
+        "de": "dauern",
+        "approx": true
+      },
+      {
+        "hy": "կիրառվել",
+        "lat": "kirarvel",
+        "de": "angewendet werden",
+        "approx": true
+      },
+      {
+        "hy": "նուրբ",
+        "lat": "noorb",
+        "de": "zart",
+        "approx": true
+      },
+      {
+        "hy": "քրիստոնեական",
+        "lat": "qristoneakan",
+        "de": "christlich",
+        "approx": true
+      },
+      {
+        "hy": "մայր",
+        "lat": "mayr",
+        "de": "Mutter",
+        "approx": true
+      },
+      {
+        "hy": "աճել",
+        "lat": "achel",
+        "de": "wachsen",
+        "approx": true
+      }
+    ]
+  }
+]
