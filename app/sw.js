@@ -1,5 +1,5 @@
-const cacheName='rochade-v2'
-const assets=['./','index.html','app.js','style.css','scene.svg','knight.svg','vocab.json']
+const cacheName='rochade-v3'
+const assets=['./','index.html','app.js','style.css','scene.svg','knight.svg','vocab.json','manifest.webmanifest','icons/icon-180.png','icons/icon-192.png','icons/icon-512.png']
 self.addEventListener('install',event=>event.waitUntil((async()=>{
   const cache=await caches.open(cacheName)
   await cache.addAll(assets)
