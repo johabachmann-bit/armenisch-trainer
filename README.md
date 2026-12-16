@@ -1,33 +1,31 @@
-# Rochade · Ostarmenisch lernen
+# Rochade · Learn Eastern Armenian
 
-Im Projektordner mit `python3 -m http.server 4400 --bind 127.0.0.1 --directory app` starten und [die App öffnen](http://127.0.0.1:4400/). Keine Installation oder Anmeldung. Nur der Inhalt von `app/` wird ausgeliefert. Der Chat und die Rohdaten gehören nicht ins Projekt.
+An offline Eastern Armenian vocabulary trainer with English as the base language. Start it from the project folder with `python3 -m http.server 4400 --bind 127.0.0.1 --directory app` and [open the app](http://127.0.0.1:4400/). No installation or sign-in. Only the contents of `app/` are served. The chat and the raw data do not belong in the project.
 
-Nach dem ersten vollständigen Laden speichert ein Service Worker die Dateien offline, sofern der Browser dies erlaubt. Der Lernstand liegt im localStorage dieser Browseradresse. Das Löschen der Websitedaten entfernt ihn. Audio erscheint nur mit einer lokalen armenischen Systemstimme.
+The published copy lives at https://johabachmann-bit.github.io/armenisch-trainer/app/. On an iPhone, open it in Safari and choose Share → Add to Home Screen. After the first complete load a service worker keeps the files available offline. Progress is stored in the localStorage of that address; clearing the website data removes it. There is no sync. Audio only appears when the device has a local Armenian system voice.
 
-Die Vorschauadresse ist nur am Mac erreichbar. Für ein iPhone muss der Ordner separat auf dem Gerät über einen lokalen statischen Server unter localhost geöffnet werden. Für den Offline-Cache braucht der Browser localhost oder HTTPS. Es gibt keine Synchronisierung.
+## Playing
 
-## Spielen
+The board opens every lesson directly. Keys 1–4 pick answers and Enter moves on. In typing mode the shown transliteration and every English variant separated by / count. Case, spaces, punctuation, brackets, a leading “to”/“a”/“the” and contractions such as “I'm” do not matter. A correct answer gives 10 XP, from the third in a row 15 XP. A mistake puts the card back up to two places in the round. On the board, the latest answer per card counts. A correct answer on a new or due card moves it to the next box, due again after 1, 3, 7, 14, 30 and then 60 days; practising a card before it is due keeps its schedule, and a mistake makes it due again at once. “Review” mixes due cards from all lessons in rounds of at most 20 cards. Manual practice is always possible.
 
-Das Brett öffnet jede Lektion direkt. Die Tasten 1–4 wählen Antworten, Enter geht weiter. Im Eingabemodus gelten auch die angezeigte Umschrift und die mit / getrennten deutschen Varianten. Großschreibung, Leer- und Satzzeichen spielen keine Rolle. Treffer geben 10 XP, ab dem dritten in Folge 15 XP. Auf dem Brett zählt die zuletzt richtige Antwort pro Karte. Ein Fehler stellt die Karte in der Runde bis zu zwei Plätze zurück. „Wiederholen“ mischt fällige Karten aus allen Lektionen in Runden mit höchstens 20 Karten. Manuelles Training bleibt jederzeit möglich.
+## Vocabulary and licences
 
-## Wortschatz und Lizenzen
+* Squares 1–12 hold 147 private cards based on Jaquelin’s lessons, edited, supplemented and translated into English. The Latin spellings follow her notes and write the pronunciation (for example *yerqel* for երգել), partly standardised. For “he/she is not” the standalone negation չէ is used; the classroom form չի is used as an auxiliary.
+* Squares 13–64 hold 1,092 entries. They are based on the authors of the [English Wiktionary](https://en.wiktionary.org/wiki/Category:Armenian_lemmas), extracted with Wiktextract by Tatu Ylonen via [Kaikki Armenian](https://kaikki.org/dictionary/Armenian/), retrieved on 14 Dec 2026. The English meanings are chosen and shortened from those entries’ English senses. Edited core vocabulary under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The revision histories of the entries name the contributors.
+* The words were selected by matching against the Armenian entries of the English Wiktionary. Everyday words and Armenian translations from the [German Wiktionary](https://de.wiktionary.org/) via [Kaikki German](https://kaikki.org/dewiktionary/rawdata.html) were added, ranked by frequent words from the [Leipzig Corpora Collection](https://downloads.wortschatz-leipzig.de/corpora/hye_wikipedia_2021_100K.tar.gz), Leipzig University, SAW Leipzig and InfAI, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The word list of the Armenian Wikipedia 2021 with 100,000 sentences was used for weighting, so the corpus also contains more formal language. ≈ marks automatically approximated transliterations, not checked phonetic spelling. Words with several meanings show a selection of them. No complete native-speaker review.
 
-* Felder 1–12 enthalten 147 private Lernkarten nach Jaquelins Unterricht, redaktionell ergänzt und ins Deutsche übersetzt. Die lateinischen Schreibweisen folgen ihren Notizen, teils vereinheitlicht. Bei „er/sie ist nicht“ steht die selbstständige Verneinung չէ. Die Unterrichtsform չի wird als Hilfsverb gebraucht.
-* Felder 13–64 enthalten 1.092 Einträge. Grundlage sind die Autorinnen und Autoren des [englischen](https://en.wiktionary.org/wiki/Category:Armenian_lemmas) und [deutschen Wiktionary](https://de.wiktionary.org/), extrahiert mit Wiktextract von Tatu Ylonen über [Kaikki Armenisch](https://kaikki.org/dictionary/Armenian/) und [Kaikki Deutsch](https://kaikki.org/dewiktionary/rawdata.html), abgerufen am 14.12.2026. Bearbeiteter Grundwortschatz unter [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Die Versionsgeschichten der jeweiligen Stichwörter nennen die Mitwirkenden.
-* Für die Auswahl wurden die armenischen Wörter mit den armenischen Einträgen des englischen Wiktionary abgeglichen. Alltagswörter und redigierte deutsch-armenische Übersetzungspaare ergänzen häufige Wörter aus der [Leipzig Corpora Collection](https://downloads.wortschatz-leipzig.de/corpora/hye_wikipedia_2021_100K.tar.gz), Universität Leipzig, SAW Leipzig und InfAI, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Verwendet wurde die Wortliste der armenischen Wikipedia 2021 mit 100.000 Sätzen zur Gewichtung. Der Korpus enthält entsprechend auch formellere Sprache. Deutsche Bedeutungen wurden ausgewählt, übersetzt und gekürzt. ≈ markiert automatisch angenäherte Umschriften, keine geprüfte Lautschrift. Mehrdeutige Wörter zeigen eine Auswahl ihrer Bedeutungen. Keine vollständige muttersprachliche Prüfung.
+## Adding book lessons
 
-## Buchlektionen ergänzen
-
-Nach Prüfung der Scans für jede Lektion ein Objekt ans Array in `app/vocab.json` anhängen, etwa
+After checking the scans, append one object per lesson to the array in `app/vocab.json`, for example
 
 ```json
 {
-  "title": "Im Café",
-  "source": "Buch · Kapitel 1",
+  "title": "At the café",
+  "source": "Book · Chapter 1",
   "cards": [
-    {"hy":"Սուրճ եմ ուզում","lat":"Soorj em oozoom","de":"Ich möchte Kaffee","image":"images/cafe.webp","aliases":["Surj em uzum"]}
+    {"hy":"Սուրճ եմ ուզում","lat":"Soorj em oozoom","en":"I want coffee","image":"images/cafe.webp","aliases":["Surj em uzum"]}
   ]
 }
 ```
 
-Jede Lektion braucht mindestens eine Karte. Das Feld hy dient als eindeutiger Schlüssel für den Lernstand. Für optionale Bilder Dateien in `app/images/` mit einfachen Dateinamen ohne Leerzeichen nutzen. aliases und image sind optional. Ab Lektion 65 erscheint ein weiteres Brett. Bei jeder Änderung in `app/sw.js` die Versionsnummer in cacheName erhöhen und nach der Installation neu laden. Den Speicherschlüssel in app.js beibehalten.
+Every lesson needs at least one card. The hy field is the unique key for the learning progress. For optional images put files in `app/images/` with simple file names without spaces. aliases and image are optional. From lesson 65 on a further board appears. With every change, raise the version number in cacheName in `app/sw.js`; installed copies then update and reload by themselves the next time they are opened. Keep the storage key in app.js.

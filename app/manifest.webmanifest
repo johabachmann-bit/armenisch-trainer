@@ -1,8 +1,8 @@
 {
-  "name": "Armenisch",
-  "short_name": "Armenisch",
-  "description": "Ostarmenisch lernen",
-  "lang": "de",
+  "name": "Rochade · Learn Eastern Armenian",
+  "short_name": "Armenian",
+  "description": "Learn Eastern Armenian with English",
+  "lang": "en",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
