@@ -21,8 +21,14 @@
 </div></header>
 <main class="wrap">
 <section id="hero"></section>
+<div id="audio-tools" hidden>
+<button data-mute aria-pressed="false">Mute audio</button>
+<button data-download-audio disabled>Download audio for offline use</button>
+<span id="audio-status" role="status"></span>
+</div>
 <div id="content">Loading lessons …</div>
 </main>
+<audio id="pronunciation" preload="none" crossorigin="anonymous"></audio>
 <dialog></dialog>
 <div id="notice" role="status"></div>
 <script type="module" src="app.js"></script>

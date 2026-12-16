@@ -10,7 +10,7 @@ const modes = ['Choice','Typing','Flashcards']
 const intervals = [0,1,3,7,14,30,60]
 const day = 86400000
 const key = 'rochade-v1'
-const state = {xp:0, streak:0, best:0, records:{}, lesson:0, mode:0, reverse:false}
+const state = {xp:0, streak:0, best:0, records:{}, lesson:0, mode:0, reverse:false, muted:false}
 let storageError = false
 try { Object.assign(state,JSON.parse(localStorage.getItem(key))) } catch { storageError=true }
 function save(){
@@ -31,7 +31,62 @@ const shuffle = list => {
   }
   return arr
 }
-let lessons, all, page=0, queue, total, feedback, review=false, choices, boardPage=0, voice
+let lessons, all, page=0, queue, total, feedback, review=false, choices, boardPage=0
+const player = $('#pronunciation')
+const audioStatus = $('#audio-status')
+const downloadButton = $('[data-download-audio]')
+const pendingAudio = new Set()
+let downloading = false
+const audioURL = c => `audio/${c.id}.mp3`
+const replayButton = () => `<button class="speaker" data-speak type="button" aria-label="Play Armenian pronunciation" ${state.muted?'disabled':''}>🔊</button>`
+
+function playAudio(c){
+  if(state.muted) return
+  const url=audioURL(c)
+  if(!downloading) audioStatus.textContent=''
+  if(player.getAttribute('src')===url) player.currentTime=0
+  else player.src=url
+  // Keep play() on the answer or replay gesture for Safari.
+  player.play().catch(error=>{
+    if(error.name!=='AbortError' && !state.muted && !downloading && player.getAttribute('src')===url){
+      audioStatus.textContent='Pronunciation unavailable. Try again when online.'
+    }
+  })
+  if(navigator.serviceWorker && !navigator.serviceWorker.controller) pendingAudio.add(url)
+}
+
+function updateMute(){
+  $('[data-mute]').setAttribute('aria-pressed',state.muted)
+  const replay=$('[data-speak]')
+  if(replay) replay.disabled=state.muted
+}
+
+async function cacheClip(url){
+  const response=await fetch(url,{headers:{'X-Rochade-Download':'1'}})
+  if(!response.ok) throw new Error('Audio download failed')
+  await response.arrayBuffer()
+}
+
+async function downloadAudio(){
+  if(downloading || !navigator.serviceWorker?.controller) return
+  if(!navigator.onLine){
+    audioStatus.textContent='Connect to the internet to download audio.'
+    return
+  }
+  downloading=downloadButton.disabled=true
+  let next=0, completed=0, failed=0
+  audioStatus.textContent='Downloading pronunciation audio …'
+  async function downloadClips(){
+    while(next<all.length){
+      const card=all[next++]
+      try { await cacheClip(audioURL(card)); completed++ } catch { failed++ }
+      if((completed+failed)%25===0) audioStatus.textContent=`Downloaded ${completed} / ${all.length} pronunciations …`
+    }
+  }
+  await Promise.all(Array.from({length:6},downloadClips))
+  audioStatus.textContent=failed?`${completed} / ${all.length} pronunciations available offline. Try again to finish.`:'All pronunciations are available offline.'
+  downloading=downloadButton.disabled=false
+}
 const lesson = ()=>lessons[state.lesson]
 function start(isReview=false){
   page=0
@@ -74,7 +129,7 @@ function face(c,hy){
 const sense = c => normalize(c.en)
 function answers(c){
   if(state.mode===2) return feedback?.reveal?
-    `<div class="solution">${face(c,state.reverse)}</div><div class="options"><button data-grade="0">Again</button><button class="primary" data-grade="1">Got it ✓</button></div>`:
+    `<div class="solution answer-line"><div>${face(c,state.reverse)}</div>${replayButton()}</div><div class="options"><button data-grade="0">Again</button><button class="primary" data-grade="1">Got it ✓</button></div>`:
     '<button class="primary wide" data-reveal>Show answer</button>'
   if(state.mode===1) return `<form><input aria-label="Answer" lang="${state.reverse?'hy':'en'}" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" placeholder="${state.reverse?'Armenian or transliteration':'English meaning'}" required><button class="primary">Check</button></form><button class="link wide" data-grade="0">I don’t know</button>`
   if(!choices){
@@ -102,9 +157,9 @@ function training(){
     <div class="settings"><div class="tabs">${buttons(modes,state.mode,'mode')}</div>
     <button class="direction" data-flip title="Switch direction">${state.reverse?'English → Armenian':'Armenian → English'} ⇄</button></div>
     <div class="prompt">${c.image && /^images\/[\w.-]+$/.test(c.image)?`<img alt="" src="${c.image}">`:''}
-    <div>${face(c,!state.reverse)}${voice&&!state.reverse?' <button data-speak aria-label="Listen">🔊</button>':''}</div></div>
+    <div>${face(c,!state.reverse)}</div></div>
     ${graded?`<div class="result ${feedback.ok?'right':'wrong'}" role="status"><div><strong>${feedback.ok?'✓ Correct! +'+feedback.points+' XP':'Not quite – practise it again'}</strong>
-    <div>${face(c,state.reverse)}</div></div><button class="primary" data-next>Next →</button></div>`:answers(c)}
+    <div class="answer-line"><div>${face(c,state.reverse)}</div>${replayButton()}</div></div><button class="primary" data-next>Next →</button></div>`:answers(c)}
     </section>`
 }
 function picker(){
@@ -131,6 +186,7 @@ function render(){
 function grade(ok){
   if(feedback && !feedback.reveal) return
   const c=queue[0], old=rank(), prev=record(c)
+  if(ok) playAudio(c)
   // Only a new or due card moves up a box; extra practice keeps its schedule.
   const box=!ok?0:!prev||prev.due<=Date.now()?Math.min((prev?.box||0)+1,6):prev.box
   state.records[c.hy]={box,due:ok&&prev&&box===prev.box&&prev.due>Date.now()?prev.due:Date.now()+intervals[box]*day}
@@ -199,13 +255,14 @@ document.addEventListener('click',e=>{
   if('reveal' in d){feedback={reveal:true};render()}
   if('next' in d)next()
   if('close' in d)$('dialog').close()
-  if('speak' in d && voice){
-    speechSynthesis.cancel()
-    const u=new SpeechSynthesisUtterance(queue[0].hy)
-    u.voice=voice
-    u.lang=voice.lang
-    speechSynthesis.speak(u)
+  if('speak' in d)playAudio(queue[0])
+  if('mute' in d){
+    state.muted=!state.muted
+    if(state.muted) player.pause()
+    save()
+    updateMute()
   }
+  if('downloadAudio' in d)downloadAudio()
 })
 document.addEventListener('keydown',e=>{
   if(page||e.repeat||e.target.matches('input')||$('dialog').open||e.metaKey||e.ctrlKey)return
@@ -214,14 +271,24 @@ document.addEventListener('keydown',e=>{
   if(e.key==='Enter')$('[data-next],[data-reveal]')?.click()
 })
 function serviceWorker(){
-  if(!('serviceWorker' in navigator)) return
+  if(!('serviceWorker' in navigator)){
+    audioStatus.textContent='Offline audio storage is unavailable in this browser.'
+    return
+  }
   // Reload once when an updated worker takes over, so the installed app shows the new version.
   const hadController=Boolean(navigator.serviceWorker.controller)
   let reloading=false
+  downloadButton.disabled=!hadController
   navigator.serviceWorker.addEventListener('controllerchange',()=>{
-    if(!hadController||reloading) return
-    reloading=true
-    location.reload()
+    if(hadController && !reloading){
+      reloading=true
+      location.reload()
+    }
+    if(navigator.serviceWorker.controller){
+      downloadButton.disabled=downloading
+      for(const url of pendingAudio) cacheClip(url).catch(()=>{})
+      pendingAudio.clear()
+    }
   })
   navigator.serviceWorker.register('sw.js').then(reg=>{
     document.addEventListener('visibilitychange',()=>{ if(document.visibilityState==='visible') reg.update().catch(()=>{}) })
@@ -232,16 +299,8 @@ try{
   all=lessons.flatMap(l=>l.cards)
   if(!lesson())state.lesson=0
   boardPage=Math.floor(state.lesson/64)
-  if('speechSynthesis' in window){
-    const findVoice=()=>speechSynthesis.getVoices().find(v=>v.localService&&/^hy(-|$)/i.test(v.lang))
-    voice=findVoice()
-    speechSynthesis.onvoiceschanged=()=>{
-      const found=findVoice()
-      if(Boolean(found)===Boolean(voice)) return
-      voice=found
-      if(!$('input'))render()
-    }
-  }
+  $('#audio-tools').hidden=false
+  updateMute()
   start()
   serviceWorker()
 }catch(error){
